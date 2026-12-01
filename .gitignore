@@ -5,3 +5,5 @@ __pycache__/
 .vercel/
 assets/data/admin-auth.json
 assets/data/enquiries.json
+netlify-drop/
+svvk-netlify-drop.zip
