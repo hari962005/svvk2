@@ -1,0 +1,822 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Faculty & Staff Directory | Sri Vivekananda Vidya Kendra Hoskote</title>
+  <meta name="description" content="Meet our team of 36 dedicated, well-qualified teachers and educators at Sri Vivekananda Vidya Kendra, Hoskote.">
+  <link rel="icon" type="image/png" href="assets/images/school-logo.png">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              maroon: '#cc0000',
+              maroonDark: '#990000',
+              maroonLight: '#e61919',
+              saffron: '#d9380b',
+              saffronLight: '#f25c2a',
+              gold: '#c8921a',
+              goldLight: '#ecc05c',
+              cream: '#fafafa',
+              sand: '#f2f2f4'
+            }
+          },
+          fontFamily: {
+            display: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            script: ['"Sacramento"', 'cursive'],
+            sanskrit: ['"Tiro Devanagari Sanskrit"', 'serif'],
+            sans: ['"Plus Jakarta Sans"', '"Mukta"', 'sans-serif'],
+            body: ['"Mukta"', 'sans-serif']
+          }
+        }
+      }
+    }
+  </script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="assets/css/custom.css?v=20261130">
+</head>
+<body class="bg-brand-cream text-stone-800 antialiased selection:bg-brand-maroon selection:text-white">
+
+  <div id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- ================= GURUKUL-STYLE TWO-TIER HEADER: WHITE UTILITY BAR ================= -->
+  <div class="bg-white text-[#cc0000] text-xs py-2 px-4 border-b border-stone-200 relative z-30">
+    <div class="max-w-7xl mx-auto flex items-center justify-between gap-4">
+      <div class="flex items-center gap-2.5 overflow-hidden flex-1 min-w-0">
+        <span class="inline-flex items-center gap-1.5 bg-[#cc0000] text-white text-[10px] font-extrabold uppercase tracking-wider px-2.5 py-0.5 rounded-full shrink-0">
+          <span class="w-1.5 h-1.5 rounded-full bg-white animate-pulse"></span> Admissions 2027–28
+        </span>
+        <div class="overflow-hidden w-full">
+          <div class="ticker-track font-semibold gap-10 text-stone-700">
+            <span data-cms="site.tickerText">Admissions open for Bal Vatika to Class 10 &middot; 100% CBSE Results for 7 Consecutive Years &middot; Admission Enquiry: 8050209870 &middot; Landline: 08027931778</span>
+            <span>Admissions open for Bal Vatika to Class 10 &middot; 100% CBSE Results for 7 Consecutive Years &middot; Admission Enquiry: 8050209870 &middot; Landline: 08027931778</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hidden md:flex items-center gap-4 text-[11px] font-bold text-[#cc0000] shrink-0">
+        <a href="events.html" class="hover:underline">News &amp; Events</a>
+        <a href="affiliation.html" class="hover:underline">Affiliation</a>
+        <a href="tel:+918050209870" data-cms-tel="admission" class="hover:underline flex items-center gap-1">
+          <i class="fa-solid fa-phone text-[10px]"></i> 8050209870
+        </a>
+        <a href="admin.html" class="inline-flex items-center gap-1 bg-red-50 hover:bg-[#cc0000] text-[#cc0000] hover:text-white px-2.5 py-0.5 rounded-full border border-red-200 transition">
+          <i class="fa-solid fa-sliders text-[10px]"></i> Admin
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= MAIN VIBRANT RED NAVIGATION BAR ================= -->
+  <header id="mainNav" class="sticky top-0 z-40 glass-nav text-white shadow-md">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between min-h-[68px] lg:min-h-[82px] py-1.5 gap-4">
+        <a href="index.html" class="flex items-center gap-3 group shrink-0 py-1">
+          <div class="w-10 h-10 sm:w-11 sm:h-11 rounded-full bg-white p-0.5 flex items-center justify-center shrink-0 shadow-sm ring-1 ring-white/40">
+            <img src="assets/images/school-logo.png" alt="Sri Vivekananda Vidya Kendra Logo" class="w-full h-full object-contain rounded-full">
+          </div>
+          <div>
+            <div class="flex items-center gap-1.5">
+              <span class="font-sanskrit text-amber-200 text-[10px] sm:text-[11px] font-bold" data-cms="site.motto">॥ विद्या ददाति विनयम् ॥</span>
+              <span class="hidden sm:inline-block text-[9px] font-extrabold text-white bg-white/20 border border-white/30 px-1.5 py-0.5 rounded">CBSE 830680</span>
+            </div>
+            <h1 class="font-display text-base sm:text-xl font-bold text-white leading-tight group-hover:text-amber-100 transition-colors" data-cms="site.schoolName">
+              Sri Vivekananda Vidya Kendra
+            </h1>
+            <p class="hidden sm:block text-[10px] text-white/95 font-medium leading-tight mt-0.5 whitespace-pre-line" data-cms="site.address">Affiliated to CBSE, New Delhi&#10;Sri Rama Krishna Road, Sir M.V. Extension, Hoskote</p>
+          </div>
+        </a>
+
+        <nav class="hidden lg:flex items-center gap-2.5 xl:gap-4 text-xs xl:text-[13px] font-semibold text-white whitespace-nowrap">
+          <a href="index.html" class="nav-link-anim hover:text-white/90 transition">Home</a>
+          <a href="about.html" class="nav-link-anim hover:text-white/90 transition">About Us</a>
+          <a href="infrastructure.html" class="nav-link-anim hover:text-white/90 transition">Facilities</a>
+          <a href="staff.html" class="border-b-2 border-white pb-0.5">Faculty</a>
+          <a href="students.html" class="nav-link-anim hover:text-white/90 transition">Students</a>
+          <a href="gallery.html" class="nav-link-anim hover:text-white/90 transition">Gallery</a>
+          <a href="disclosure.html" class="nav-link-anim hover:text-white/90 transition">Mandatory Public Disclosure</a>
+          <a href="contact.html" class="nav-link-anim hover:text-white/90 transition">Contact</a>
+        </nav>
+
+        <div class="flex items-center gap-2.5 shrink-0">
+          <button type="button" data-open-search aria-label="Quick search" title="Search campus (Ctrl+K)" class="p-2 rounded-full bg-white/15 hover:bg-white text-white hover:text-[#cc0000] border border-white/30 transition">
+            <i class="fa-solid fa-magnifying-glass text-sm"></i>
+          </button>
+          <a href="index.html#admission" class="hidden sm:inline-flex items-center gap-2 border border-white/85 bg-transparent hover:bg-white text-white hover:text-[#cc0000] font-semibold text-xs px-4 py-2 transition">
+            <span>Apply Online</span>
+          </a>
+          <button id="mobileMenuBtn" aria-label="Open menu" class="lg:hidden p-2 rounded-xl text-white hover:bg-white/15">
+            <i class="fa-solid fa-bars text-xl"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer -->
+  <div id="mobileMenu" class="fixed inset-0 z-[60] bg-stone-950/60 backdrop-blur-sm transition-transform duration-300 translate-x-full">
+    <div class="absolute right-0 top-0 bottom-0 w-80 bg-white shadow-2xl p-6 flex flex-col justify-between overflow-y-auto">
+      <div>
+        <div class="flex items-center justify-between pb-4 border-b border-stone-200">
+          <div class="flex items-center gap-2.5"><img src="assets/images/school-logo.png" alt="Logo" class="w-10 h-10 object-contain"><div><h2 class="font-display font-bold text-base text-stone-900">SVVK Hoskote</h2><span class="text-[10px] text-[#cc0000] font-bold">CBSE 830680</span></div></div>
+          <button id="closeMobileMenu" aria-label="Close menu" class="p-2 text-stone-500"><i class="fa-solid fa-xmark text-lg"></i></button>
+        </div>
+        <nav class="mt-6 flex flex-col gap-2 text-sm font-semibold text-stone-800">
+          <a href="index.html" class="mobile-nav-link py-2.5 px-3 rounded-xl hover:bg-stone-50">Home</a>
+          <a href="about.html" class="mobile-nav-link py-2.5 px-3 rounded-xl hover:bg-stone-50">About Us</a>
+          <a href="infrastructure.html" class="mobile-nav-link py-2.5 px-3 rounded-xl hover:bg-stone-50">Campus &amp; Facilities</a>
+          <a href="staff.html" class="mobile-nav-link py-2.5 px-3 rounded-xl bg-red-50 text-[#cc0000]">Faculty (36)</a>
+          <a href="students.html" class="mobile-nav-link py-2.5 px-3 rounded-xl hover:bg-stone-50">Students (588)</a>
+          <a href="gallery.html" class="mobile-nav-link py-2.5 px-3 rounded-xl hover:bg-stone-50">Photo Gallery</a>
+          <a href="events.html" class="mobile-nav-link py-2.5 px-3 rounded-xl hover:bg-stone-50">News &amp; Events</a>
+          <a href="disclosure.html" class="mobile-nav-link py-2.5 px-3 rounded-xl hover:bg-stone-50">Mandatory Public Disclosure</a>
+          <a href="affiliation.html" class="mobile-nav-link py-2.5 px-3 rounded-xl hover:bg-stone-50">Affiliation Status</a>
+          <a href="contact.html" class="mobile-nav-link py-2.5 px-3 rounded-xl hover:bg-stone-50">Contact Us</a>
+          <a href="admin.html" class="mobile-nav-link py-2.5 px-3 rounded-xl bg-stone-900 text-white mt-2">Admin Panel</a>
+        </nav>
+      </div>
+      <a href="index.html#admission" class="block w-full text-center bg-[#cc0000] text-white py-3 rounded-xl font-bold text-sm">Admissions 2027–28</a>
+    </div>
+  </div>
+
+  <!-- Hero Header with Faculty & Management Stage Photo Background -->
+  <section class="relative overflow-hidden py-20 sm:py-24 lg:py-28 bg-stone-950 border-b-4 border-[#cc0000]">
+    <img src="assets/images/campus/photo-22.jpg" alt="Sri Vivekananda Vidya Kendra Faculty and Management Group" class="absolute inset-0 w-full h-full object-cover object-center pointer-events-none">
+    <div class="absolute inset-0 bg-gradient-to-b from-black/55 via-black/40 to-black/65 pointer-events-none"></div>
+    <div class="relative z-10 max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 text-center reveal reveal-up">
+      <span class="inline-block bg-[#cc0000] text-white font-extrabold text-xs uppercase tracking-widest px-4 py-1.5 rounded-full border border-white/35 shadow-lg">
+        Guiding Hands &amp; Inspiring Minds
+      </span>
+      <h2 class="hero-slide-title text-3xl sm:text-5xl mt-4 tracking-tight">
+        Our Dedicated Faculty &amp; Staff
+      </h2>
+      <p class="hero-slide-copy text-sm sm:text-base mt-3 leading-relaxed">
+        A concerned and supportive management, principal, and team of 36 well-qualified professional staff encourage children to imbibe human values and develop social skills along with academic excellence.
+      </p>
+    </div>
+  </section>
+
+  <!-- Interactive Search & Filter Bar -->
+  <section class="py-6 bg-white border-b border-amber-200/70 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row items-center justify-between gap-4">
+        <div id="cmsStaffFilterBtns" class="flex flex-wrap items-center gap-2">
+          <button class="staff-filter-btn px-4 py-1.5 rounded-full text-xs font-bold transition bg-brand-maroon text-white shadow-md" data-filter="all">All Faculty (36)</button>
+          <button class="staff-filter-btn px-4 py-1.5 rounded-full text-xs font-bold transition bg-stone-100 text-stone-700 hover:bg-amber-50" data-filter="admin">Principal (1)</button>
+          <button class="staff-filter-btn px-4 py-1.5 rounded-full text-xs font-bold transition bg-stone-100 text-stone-700 hover:bg-amber-50" data-filter="tgt">TGT (Secondary) (12)</button>
+          <button class="staff-filter-btn px-4 py-1.5 rounded-full text-xs font-bold transition bg-stone-100 text-stone-700 hover:bg-amber-50" data-filter="prt">PRT (Primary) (21)</button>
+          <button class="staff-filter-btn px-4 py-1.5 rounded-full text-xs font-bold transition bg-stone-100 text-stone-700 hover:bg-amber-50" data-filter="special">Wellness &amp; Special Educator (2)</button>
+        </div>
+
+        <div class="flex items-center gap-3 w-full md:w-auto">
+          <div class="relative w-full md:w-64">
+            <i class="fa-solid fa-magnifying-glass absolute left-3 top-1/2 -translate-y-1/2 text-stone-400 text-xs"></i>
+            <input id="staffSearch" type="text" placeholder="Search teacher by name..." class="w-full text-xs pl-8 pr-4 py-2.5 rounded-xl border border-stone-300 focus:outline-none focus:border-brand-maroon">
+          </div>
+          <span id="staffCount" class="text-xs text-stone-500 font-semibold whitespace-nowrap hidden sm:inline">36 faculty members showing</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Staff Cards Grid -->
+  <section class="py-14 bg-brand-cream bg-heritage-dots">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div id="staffGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
+
+        <!-- 1 -->
+        <div class="staff-card card-elevate card-spotlight bg-white p-6 rounded-2xl border-2 border-brand-maroon/30 shadow-md flex flex-col justify-between" data-category="admin" data-name="Tejigoudar Ashwini Marigoudar" data-role="Principal">
+          <div>
+            <div class="flex items-center justify-between mb-3">
+              <img src="assets/images/principal.jpg" alt="Tejigoudar Ashwini Marigoudar" class="w-12 h-12 rounded-full object-cover object-center border-2 border-brand-maroon shadow-sm">
+              <span class="text-[10px] bg-brand-maroon text-white font-extrabold px-2.5 py-0.5 rounded-full">Principal</span>
+            </div>
+            <h3 class="font-extrabold text-stone-900 text-base">Tejigoudar Ashwini Marigoudar</h3>
+            <p class="text-xs text-brand-maroon font-bold mt-0.5">Head of Institution</p>
+            <div class="mt-4 pt-3 border-t border-stone-100 text-xs text-stone-600">
+              <p><strong>Qualification:</strong> M.Sc B.Ed</p>
+              <p class="mt-0.5"><strong>Experience:</strong> 14 Years</p>
+              <p class="text-[11px] text-stone-400 mt-0.5">Sl. No: 1</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- 2 -->
+        <div class="staff-card card-elevate card-spotlight bg-white p-6 rounded-2xl border border-amber-200/80 shadow-sm flex flex-col justify-between" data-category="special" data-name="Bhagyashree" data-role="Wellness Teacher">
+          <div>
+            <div class="flex items-center justify-between mb-3">
+              <span class="w-10 h-10 rounded-full bg-emerald-50 text-emerald-700 flex items-center justify-center font-bold text-sm"><i class="fa-solid fa-star"></i></span>
+              <span class="text-[10px] bg-emerald-50 text-emerald-700 font-extrabold px-2.5 py-0.5 rounded-full">Wellness Teacher</span>
+            </div>
+            <h3 class="font-extrabold text-stone-900 text-base">Bhagyashree</h3>
+            <p class="text-xs text-stone-500 font-bold mt-0.5">Wellness Teacher</p>
+            <div class="mt-4 pt-3 border-t border-stone-100 text-xs text-stone-600">
+              <p><strong>Qualification:</strong> MA</p>
+              <p class="text-[11px] text-stone-400 mt-0.5">Sl. No: 2</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3 -->
+        <div class="staff-card card-elevate card-spotlight bg-white p-6 rounded-2xl border border-amber-200/80 shadow-sm flex flex-col justify-between" data-category="special" data-name="Jalajakshi B" data-role="Special Educator">
+          <div>
+            <div class="flex items-center justify-between mb-3">
+              <span class="w-10 h-10 rounded-full bg-emerald-50 text-emerald-700 flex items-center justify-center font-bold text-sm"><i class="fa-solid fa-star"></i></span>
+              <span class="text-[10px] bg-emerald-50 text-emerald-700 font-extrabold px-2.5 py-0.5 rounded-full">Special Educator</span>
+            </div>
+            <h3 class="font-extrabold text-stone-900 text-base">Jalajakshi B</h3>
+            <p class="text-xs text-stone-500 font-bold mt-0.5">Special Educator</p>
+            <div class="mt-4 pt-3 border-t border-stone-100 text-xs text-stone-600">
+              <p><strong>Qualification:</strong> B.A B.Ed IDD</p>
+              <p class="text-[11px] text-stone-400 mt-0.5">Sl. No: 3</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- 4 -->
+        <div class="staff-card card-elevate card-spotlight bg-white p-6 rounded-2xl border border-amber-200/80 shadow-sm flex flex-col justify-between" data-category="tgt" data-name="Likhitha M G" data-role="TGT">
+          <div>
+            <div class="flex items-center justify-between mb-3">
+              <span class="w-10 h-10 rounded-full bg-amber-100 text-brand-maroon flex items-center justify-center font-bold text-sm"><i class="fa-solid fa-chalkboard-user"></i></span>
+              <span class="text-[10px] bg-amber-100 text-amber-900 font-extrabold px-2.5 py-0.5 rounded-full">TGT</span>
+            </div>
+            <h3 class="font-extrabold text-stone-900 text-base">Likhitha M G</h3>
+            <p class="text-xs text-brand-saffron font-bold mt-0.5">Trained Graduate Teacher</p>
+            <div class="mt-4 pt-3 border-t border-stone-100 text-xs text-stone-600">
+              <p><strong>Qualification:</strong> B.E B.Ed</p>
+              <p class="text-[11px] text-stone-400 mt-0.5">Sl. No: 4</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- 5 -->
+        <div class="staff-card card-elevate card-spotlight bg-white p-6 rounded-2xl border border-amber-200/80 shadow-sm flex flex-col justify-between" data-category="tgt" data-name="Dhanya Chaliyan" data-role="TGT">
+          <div>
+            <div class="flex items-center justify-between mb-3">
+              <span class="w-10 h-10 rounded-full bg-amber-100 text-brand-maroon flex items-center justify-center font-bold text-sm"><i class="fa-solid fa-chalkboard-user"></i></span>
+              <span class="text-[10px] bg-amber-100 text-amber-900 font-extrabold px-2.5 py-0.5 rounded-full">TGT</span>
+            </div>
+            <h3 class="font-extrabold text-stone-900 text-base">Dhanya Chaliyan</h3>
+            <p class="text-xs text-brand-saffron font-bold mt-0.5">Trained Graduate Teacher</p>
+            <div class="mt-4 pt-3 border-t border-stone-100 text-xs text-stone-600">
+              <p><strong>Qualification:</strong> MA B.Ed</p>
+              <p class="text-[11px] text-stone-400 mt-0.5">Sl. No: 5</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- 6 -->
+        <div class="staff-card card-elevate card-spotlight bg-white p-6 rounded-2xl border border-amber-200/80 shadow-sm flex flex-col justify-between" data-category="tgt" data-name="Sowmyashree H M" data-role="TGT">
+          <div>
+            <div class="flex items-center justify-between mb-3">
+              <span class="w-10 h-10 rounded-full bg-amber-100 text-brand-maroon flex items-center justify-center font-bold text-sm"><i class="fa-solid fa-chalkboard-user"></i></span>
+              <span class="text-[10px] bg-amber-100 text-amber-900 font-extrabold px-2.5 py-0.5 rounded-full">TGT</span>
+            </div>
+            <h3 class="font-extrabold text-stone-900 text-base">Sowmyashree H M</h3>
+            <p class="text-xs text-brand-saffron font-bold mt-0.5">Trained Graduate Teacher</p>
+            <div class="mt-4 pt-3 border-t border-stone-100 text-xs text-stone-600">
+              <p><strong>Qualification:</strong> M.Sc B.Ed</p>
+              <p class="text-[11px] text-stone-400 mt-0.5">Sl. No: 6</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- 7 -->
+        <div class="staff-card card-elevate card-spotlight bg-white p-6 rounded-2xl border border-amber-200/80 shadow-sm flex flex-col justify-between" data-category="tgt" data-name="Shiral Sumitra Mahesh" data-role="TGT">
+          <div>
+            <div class="flex items-center justify-between mb-3">
+              <span class="w-10 h-10 rounded-full bg-amber-100 text-brand-maroon flex items-center justify-center font-bold text-sm"><i class="fa-solid fa-chalkboard-user"></i></span>
+              <span class="text-[10px] bg-amber-100 text-amber-900 font-extrabold px-2.5 py-0.5 rounded-full">TGT</span>
+            </div>
+            <h3 class="font-extrabold text-stone-900 text-base">Shiral Sumitra Mahesh</h3>
+            <p class="text-xs text-brand-saffron font-bold mt-0.5">Trained Graduate Teacher</p>
+            <div class="mt-4 pt-3 border-t border-stone-100 text-xs text-stone-600">
+              <p><strong>Qualification:</strong> BA B.Ed</p>
+              <p class="text-[11px] text-stone-400 mt-0.5">Sl. No: 7</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- 8 -->
+        <div class="staff-card card-elevate card-spotlight bg-white p-6 rounded-2xl border border-amber-200/80 shadow-sm flex flex-col justify-between" data-category="tgt" data-name="Arathi Baradi" data-role="TGT">
+          <div>
+            <div class="flex items-center justify-between mb-3">
+              <span class="w-10 h-10 rounded-full bg-amber-100 text-brand-maroon flex items-center justify-center font-bold text-sm"><i class="fa-solid fa-chalkboard-user"></i></span>
+              <span class="text-[10px] bg-amber-100 text-amber-900 font-extrabold px-2.5 py-0.5 rounded-full">TGT</span>
+            </div>
+            <h3 class="font-extrabold text-stone-900 text-base">Arathi Baradi</h3>
+            <p class="text-xs text-brand-saffron font-bold mt-0.5">Trained Graduate Teacher</p>
+            <div class="mt-4 pt-3 border-t border-stone-100 text-xs text-stone-600">
+              <p><strong>Qualification:</strong> B.A B.Ed</p>
+              <p class="text-[11px] text-stone-400 mt-0.5">Sl. No: 8</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- 9 -->
+        <div class="staff-card card-elevate card-spotlight bg-white p-6 rounded-2xl border border-amber-200/80 shadow-sm flex flex-col justify-between" data-category="tgt" data-name="Shobha V" data-role="TGT">
+          <div>
+            <div class="flex items-center justify-between mb-3">
+              <span class="w-10 h-10 rounded-full bg-amber-100 text-brand-maroon flex items-center justify-center font-bold text-sm"><i class="fa-solid fa-chalkboard-user"></i></span>
+              <span class="text-[10px] bg-amber-100 text-amber-900 font-extrabold px-2.5 py-0.5 rounded-full">TGT</span>
+            </div>
+            <h3 class="font-extrabold text-stone-900 text-base">Shobha V</h3>
+            <p class="text-xs text-brand-saffron font-bold mt-0.5">Trained Graduate Teacher</p>
+            <div class="mt-4 pt-3 border-t border-stone-100 text-xs text-stone-600">
+              <p><strong>Qualification:</strong> M A B.Ed</p>
+              <p class="text-[11px] text-stone-400 mt-0.5">Sl. No: 9</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- 10 -->
+        <div class="staff-card card-elevate card-spotlight bg-white p-6 rounded-2xl border border-amber-200/80 shadow-sm flex flex-col justify-between" data-category="tgt" data-name="Swetha B P" data-role="TGT">
+          <div>
+            <div class="flex items-center justify-between mb-3">
+              <span class="w-10 h-10 rounded-full bg-amber-100 text-brand-maroon flex items-center justify-center font-bold text-sm"><i class="fa-solid fa-chalkboard-user"></i></span>
+              <span class="text-[10px] bg-amber-100 text-amber-900 font-extrabold px-2.5 py-0.5 rounded-full">TGT</span>
+            </div>
+            <h3 class="font-extrabold text-stone-900 text-base">Swetha B P</h3>
+            <p class="text-xs text-brand-saffron font-bold mt-0.5">Trained Graduate Teacher</p>
+            <div class="mt-4 pt-3 border-t border-stone-100 text-xs text-stone-600">
+              <p><strong>Qualification:</strong> M.A B.Ed</p>
+              <p class="text-[11px] text-stone-400 mt-0.5">Sl. No: 10</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- 11 -->
+        <div class="staff-card card-elevate card-spotlight bg-white p-6 rounded-2xl border border-amber-200/80 shadow-sm flex flex-col justify-between" data-category="tgt" data-name="Santosh Kumar J D" data-role="TGT">
+          <div>
+            <div class="flex items-center justify-between mb-3">
+              <span class="w-10 h-10 rounded-full bg-amber-100 text-brand-maroon flex items-center justify-center font-bold text-sm"><i class="fa-solid fa-chalkboard-user"></i></span>
+              <span class="text-[10px] bg-amber-100 text-amber-900 font-extrabold px-2.5 py-0.5 rounded-full">TGT</span>
+            </div>
+            <h3 class="font-extrabold text-stone-900 text-base">Santosh Kumar J D</h3>
+            <p class="text-xs text-brand-saffron font-bold mt-0.5">Trained Graduate Teacher</p>
+            <div class="mt-4 pt-3 border-t border-stone-100 text-xs text-stone-600">
+              <p><strong>Qualification:</strong> B.Sc B.Ed</p>
+              <p class="text-[11px] text-stone-400 mt-0.5">Sl. No: 11</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- 12 -->
+        <div class="staff-card card-elevate card-spotlight bg-white p-6 rounded-2xl border border-amber-200/80 shadow-sm flex flex-col justify-between" data-category="tgt" data-name="Vidya G" data-role="TGT">
+          <div>
+            <div class="flex items-center justify-between mb-3">
+              <span class="w-10 h-10 rounded-full bg-amber-100 text-brand-maroon flex items-center justify-center font-bold text-sm"><i class="fa-solid fa-chalkboard-user"></i></span>
+              <span class="text-[10px] bg-amber-100 text-amber-900 font-extrabold px-2.5 py-0.5 rounded-full">TGT</span>
+            </div>
+            <h3 class="font-extrabold text-stone-900 text-base">Vidya G</h3>
+            <p class="text-xs text-brand-saffron font-bold mt-0.5">Trained Graduate Teacher</p>
+            <div class="mt-4 pt-3 border-t border-stone-100 text-xs text-stone-600">
+              <p><strong>Qualification:</strong> BA B.Ed</p>
+              <p class="text-[11px] text-stone-400 mt-0.5">Sl. No: 12</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- 13 -->
+        <div class="staff-card card-elevate card-spotlight bg-white p-6 rounded-2xl border border-amber-200/80 shadow-sm flex flex-col justify-between" data-category="tgt" data-name="Shivakumar M" data-role="TGT">
+          <div>
+            <div class="flex items-center justify-between mb-3">
+              <span class="w-10 h-10 rounded-full bg-amber-100 text-brand-maroon flex items-center justify-center font-bold text-sm"><i class="fa-solid fa-chalkboard-user"></i></span>
+              <span class="text-[10px] bg-amber-100 text-amber-900 font-extrabold px-2.5 py-0.5 rounded-full">TGT</span>
+            </div>
+            <h3 class="font-extrabold text-stone-900 text-base">Shivakumar M</h3>
+            <p class="text-xs text-brand-saffron font-bold mt-0.5">Trained Graduate Teacher</p>
+            <div class="mt-4 pt-3 border-t border-stone-100 text-xs text-stone-600">
+              <p><strong>Qualification:</strong> MA B.Ed</p>
+              <p class="text-[11px] text-stone-400 mt-0.5">Sl. No: 13</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- 14 -->
+        <div class="staff-card card-elevate card-spotlight bg-white p-6 rounded-2xl border border-amber-200/80 shadow-sm flex flex-col justify-between" data-category="tgt" data-name="Ashwini A" data-role="TGT">
+          <div>
+            <div class="flex items-center justify-between mb-3">
+              <span class="w-10 h-10 rounded-full bg-amber-100 text-brand-maroon flex items-center justify-center font-bold text-sm"><i class="fa-solid fa-chalkboard-user"></i></span>
+              <span class="text-[10px] bg-amber-100 text-amber-900 font-extrabold px-2.5 py-0.5 rounded-full">TGT</span>
+            </div>
+            <h3 class="font-extrabold text-stone-900 text-base">Ashwini A</h3>
+            <p class="text-xs text-brand-saffron font-bold mt-0.5">Trained Graduate Teacher</p>
+            <div class="mt-4 pt-3 border-t border-stone-100 text-xs text-stone-600">
+              <p><strong>Qualification:</strong> MSC B.Ed</p>
+              <p class="text-[11px] text-stone-400 mt-0.5">Sl. No: 14</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- 15 -->
+        <div class="staff-card card-elevate card-spotlight bg-white p-6 rounded-2xl border border-amber-200/80 shadow-sm flex flex-col justify-between" data-category="tgt" data-name="Manjunatha G" data-role="TGT">
+          <div>
+            <div class="flex items-center justify-between mb-3">
+              <span class="w-10 h-10 rounded-full bg-amber-100 text-brand-maroon flex items-center justify-center font-bold text-sm"><i class="fa-solid fa-chalkboard-user"></i></span>
+              <span class="text-[10px] bg-amber-100 text-amber-900 font-extrabold px-2.5 py-0.5 rounded-full">TGT</span>
+            </div>
+            <h3 class="font-extrabold text-stone-900 text-base">Manjunatha G</h3>
+            <p class="text-xs text-brand-saffron font-bold mt-0.5">Trained Graduate Teacher</p>
+            <div class="mt-4 pt-3 border-t border-stone-100 text-xs text-stone-600">
+              <p><strong>Qualification:</strong> MA B.Ed</p>
+              <p class="text-[11px] text-stone-400 mt-0.5">Sl. No: 15</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- 16 -->
+        <div class="staff-card card-elevate card-spotlight bg-white p-6 rounded-2xl border border-amber-200/80 shadow-sm flex flex-col justify-between" data-category="prt" data-name="Ashok G N" data-role="PRT">
+          <div>
+            <div class="flex items-center justify-between mb-3">
+              <span class="w-10 h-10 rounded-full bg-red-50 text-brand-maroon flex items-center justify-center font-bold text-sm"><i class="fa-solid fa-book-open"></i></span>
+              <span class="text-[10px] bg-red-50 text-brand-maroon font-extrabold px-2.5 py-0.5 rounded-full">PRT</span>
+            </div>
+            <h3 class="font-extrabold text-stone-900 text-base">Ashok G N</h3>
+            <p class="text-xs text-stone-500 font-bold mt-0.5">Primary Teacher</p>
+            <div class="mt-4 pt-3 border-t border-stone-100 text-xs text-stone-600">
+              <p><strong>Qualification:</strong> BA B.PED</p>
+              <p class="text-[11px] text-stone-400 mt-0.5">Sl. No: 16</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- 17 -->
+        <div class="staff-card card-elevate card-spotlight bg-white p-6 rounded-2xl border border-amber-200/80 shadow-sm flex flex-col justify-between" data-category="prt" data-name="S Anusuya" data-role="PRT">
+          <div>
+            <div class="flex items-center justify-between mb-3">
+              <span class="w-10 h-10 rounded-full bg-red-50 text-brand-maroon flex items-center justify-center font-bold text-sm"><i class="fa-solid fa-book-open"></i></span>
+              <span class="text-[10px] bg-red-50 text-brand-maroon font-extrabold px-2.5 py-0.5 rounded-full">PRT</span>
+            </div>
+            <h3 class="font-extrabold text-stone-900 text-base">S Anusuya</h3>
+            <p class="text-xs text-stone-500 font-bold mt-0.5">Primary Teacher</p>
+            <div class="mt-4 pt-3 border-t border-stone-100 text-xs text-stone-600">
+              <p><strong>Qualification:</strong> MSC NTT</p>
+              <p class="text-[11px] text-stone-400 mt-0.5">Sl. No: 17</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- 18 -->
+        <div class="staff-card card-elevate card-spotlight bg-white p-6 rounded-2xl border border-amber-200/80 shadow-sm flex flex-col justify-between" data-category="prt" data-name="Kalpana S" data-role="PRT">
+          <div>
+            <div class="flex items-center justify-between mb-3">
+              <span class="w-10 h-10 rounded-full bg-red-50 text-brand-maroon flex items-center justify-center font-bold text-sm"><i class="fa-solid fa-book-open"></i></span>
+              <span class="text-[10px] bg-red-50 text-brand-maroon font-extrabold px-2.5 py-0.5 rounded-full">PRT</span>
+            </div>
+            <h3 class="font-extrabold text-stone-900 text-base">Kalpana S</h3>
+            <p class="text-xs text-stone-500 font-bold mt-0.5">Primary Teacher</p>
+            <div class="mt-4 pt-3 border-t border-stone-100 text-xs text-stone-600">
+              <p><strong>Qualification:</strong> BCom NTT</p>
+              <p class="text-[11px] text-stone-400 mt-0.5">Sl. No: 18</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- 19 -->
+        <div class="staff-card card-elevate card-spotlight bg-white p-6 rounded-2xl border border-amber-200/80 shadow-sm flex flex-col justify-between" data-category="prt" data-name="Muneedramma N" data-role="PRT">
+          <div>
+            <div class="flex items-center justify-between mb-3">
+              <span class="w-10 h-10 rounded-full bg-red-50 text-brand-maroon flex items-center justify-center font-bold text-sm"><i class="fa-solid fa-book-open"></i></span>
+              <span class="text-[10px] bg-red-50 text-brand-maroon font-extrabold px-2.5 py-0.5 rounded-full">PRT</span>
+            </div>
+            <h3 class="font-extrabold text-stone-900 text-base">Muneedramma N</h3>
+            <p class="text-xs text-stone-500 font-bold mt-0.5">Primary Teacher</p>
+            <div class="mt-4 pt-3 border-t border-stone-100 text-xs text-stone-600">
+              <p><strong>Qualification:</strong> BA NTT</p>
+              <p class="text-[11px] text-stone-400 mt-0.5">Sl. No: 19</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- 20 -->
+        <div class="staff-card card-elevate card-spotlight bg-white p-6 rounded-2xl border border-amber-200/80 shadow-sm flex flex-col justify-between" data-category="prt" data-name="Shobha K R" data-role="PRT">
+          <div>
+            <div class="flex items-center justify-between mb-3">
+              <span class="w-10 h-10 rounded-full bg-red-50 text-brand-maroon flex items-center justify-center font-bold text-sm"><i class="fa-solid fa-book-open"></i></span>
+              <span class="text-[10px] bg-red-50 text-brand-maroon font-extrabold px-2.5 py-0.5 rounded-full">PRT</span>
+            </div>
+            <h3 class="font-extrabold text-stone-900 text-base">Shobha K R</h3>
+            <p class="text-xs text-stone-500 font-bold mt-0.5">Primary Teacher</p>
+            <div class="mt-4 pt-3 border-t border-stone-100 text-xs text-stone-600">
+              <p><strong>Qualification:</strong> B.Com NTT</p>
+              <p class="text-[11px] text-stone-400 mt-0.5">Sl. No: 20</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- 21 -->
+        <div class="staff-card card-elevate card-spotlight bg-white p-6 rounded-2xl border border-amber-200/80 shadow-sm flex flex-col justify-between" data-category="prt" data-name="Vani A" data-role="PRT">
+          <div>
+            <div class="flex items-center justify-between mb-3">
+              <span class="w-10 h-10 rounded-full bg-red-50 text-brand-maroon flex items-center justify-center font-bold text-sm"><i class="fa-solid fa-book-open"></i></span>
+              <span class="text-[10px] bg-red-50 text-brand-maroon font-extrabold px-2.5 py-0.5 rounded-full">PRT</span>
+            </div>
+            <h3 class="font-extrabold text-stone-900 text-base">Vani A</h3>
+            <p class="text-xs text-stone-500 font-bold mt-0.5">Primary Teacher</p>
+            <div class="mt-4 pt-3 border-t border-stone-100 text-xs text-stone-600">
+              <p><strong>Qualification:</strong> BBM NTT</p>
+              <p class="text-[11px] text-stone-400 mt-0.5">Sl. No: 21</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- 22 -->
+        <div class="staff-card card-elevate card-spotlight bg-white p-6 rounded-2xl border border-amber-200/80 shadow-sm flex flex-col justify-between" data-category="prt" data-name="Lokesh V" data-role="PRT">
+          <div>
+            <div class="flex items-center justify-between mb-3">
+              <span class="w-10 h-10 rounded-full bg-red-50 text-brand-maroon flex items-center justify-center font-bold text-sm"><i class="fa-solid fa-book-open"></i></span>
+              <span class="text-[10px] bg-red-50 text-brand-maroon font-extrabold px-2.5 py-0.5 rounded-full">PRT</span>
+            </div>
+            <h3 class="font-extrabold text-stone-900 text-base">Lokesh V</h3>
+            <p class="text-xs text-stone-500 font-bold mt-0.5">Primary Teacher</p>
+            <div class="mt-4 pt-3 border-t border-stone-100 text-xs text-stone-600">
+              <p><strong>Qualification:</strong> B.com B.Lib</p>
+              <p class="text-[11px] text-stone-400 mt-0.5">Sl. No: 22</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- 23 -->
+        <div class="staff-card card-elevate card-spotlight bg-white p-6 rounded-2xl border border-amber-200/80 shadow-sm flex flex-col justify-between" data-category="prt" data-name="Karthik M" data-role="PRT">
+          <div>
+            <div class="flex items-center justify-between mb-3">
+              <span class="w-10 h-10 rounded-full bg-red-50 text-brand-maroon flex items-center justify-center font-bold text-sm"><i class="fa-solid fa-book-open"></i></span>
+              <span class="text-[10px] bg-red-50 text-brand-maroon font-extrabold px-2.5 py-0.5 rounded-full">PRT</span>
+            </div>
+            <h3 class="font-extrabold text-stone-900 text-base">Karthik M</h3>
+            <p class="text-xs text-stone-500 font-bold mt-0.5">Primary Teacher</p>
+            <div class="mt-4 pt-3 border-t border-stone-100 text-xs text-stone-600">
+              <p><strong>Qualification:</strong> BA B.PED</p>
+              <p class="text-[11px] text-stone-400 mt-0.5">Sl. No: 23</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- 24 -->
+        <div class="staff-card card-elevate card-spotlight bg-white p-6 rounded-2xl border border-amber-200/80 shadow-sm flex flex-col justify-between" data-category="prt" data-name="Shilpa N" data-role="PRT">
+          <div>
+            <div class="flex items-center justify-between mb-3">
+              <span class="w-10 h-10 rounded-full bg-red-50 text-brand-maroon flex items-center justify-center font-bold text-sm"><i class="fa-solid fa-book-open"></i></span>
+              <span class="text-[10px] bg-red-50 text-brand-maroon font-extrabold px-2.5 py-0.5 rounded-full">PRT</span>
+            </div>
+            <h3 class="font-extrabold text-stone-900 text-base">Shilpa N</h3>
+            <p class="text-xs text-stone-500 font-bold mt-0.5">Primary Teacher</p>
+            <div class="mt-4 pt-3 border-t border-stone-100 text-xs text-stone-600">
+              <p><strong>Qualification:</strong> MSc B.Ed</p>
+              <p class="text-[11px] text-stone-400 mt-0.5">Sl. No: 24</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- 25 -->
+        <div class="staff-card card-elevate card-spotlight bg-white p-6 rounded-2xl border border-amber-200/80 shadow-sm flex flex-col justify-between" data-category="prt" data-name="Rashmi N" data-role="PRT">
+          <div>
+            <div class="flex items-center justify-between mb-3">
+              <span class="w-10 h-10 rounded-full bg-red-50 text-brand-maroon flex items-center justify-center font-bold text-sm"><i class="fa-solid fa-book-open"></i></span>
+              <span class="text-[10px] bg-red-50 text-brand-maroon font-extrabold px-2.5 py-0.5 rounded-full">PRT</span>
+            </div>
+            <h3 class="font-extrabold text-stone-900 text-base">Rashmi N</h3>
+            <p class="text-xs text-stone-500 font-bold mt-0.5">Primary Teacher</p>
+            <div class="mt-4 pt-3 border-t border-stone-100 text-xs text-stone-600">
+              <p><strong>Qualification:</strong> BBM B.Ed</p>
+              <p class="text-[11px] text-stone-400 mt-0.5">Sl. No: 25</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- 26 -->
+        <div class="staff-card card-elevate card-spotlight bg-white p-6 rounded-2xl border border-amber-200/80 shadow-sm flex flex-col justify-between" data-category="prt" data-name="Shruti" data-role="PRT">
+          <div>
+            <div class="flex items-center justify-between mb-3">
+              <span class="w-10 h-10 rounded-full bg-red-50 text-brand-maroon flex items-center justify-center font-bold text-sm"><i class="fa-solid fa-book-open"></i></span>
+              <span class="text-[10px] bg-red-50 text-brand-maroon font-extrabold px-2.5 py-0.5 rounded-full">PRT</span>
+            </div>
+            <h3 class="font-extrabold text-stone-900 text-base">Shruti</h3>
+            <p class="text-xs text-stone-500 font-bold mt-0.5">Primary Teacher</p>
+            <div class="mt-4 pt-3 border-t border-stone-100 text-xs text-stone-600">
+              <p><strong>Qualification:</strong> BA B.Ed</p>
+              <p class="text-[11px] text-stone-400 mt-0.5">Sl. No: 26</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- 27 -->
+        <div class="staff-card card-elevate card-spotlight bg-white p-6 rounded-2xl border border-amber-200/80 shadow-sm flex flex-col justify-between" data-category="prt" data-name="Usha R" data-role="PRT">
+          <div>
+            <div class="flex items-center justify-between mb-3">
+              <span class="w-10 h-10 rounded-full bg-red-50 text-brand-maroon flex items-center justify-center font-bold text-sm"><i class="fa-solid fa-book-open"></i></span>
+              <span class="text-[10px] bg-red-50 text-brand-maroon font-extrabold px-2.5 py-0.5 rounded-full">PRT</span>
+            </div>
+            <h3 class="font-extrabold text-stone-900 text-base">Usha R</h3>
+            <p class="text-xs text-stone-500 font-bold mt-0.5">Primary Teacher</p>
+            <div class="mt-4 pt-3 border-t border-stone-100 text-xs text-stone-600">
+              <p><strong>Qualification:</strong> BBM PTT</p>
+              <p class="text-[11px] text-stone-400 mt-0.5">Sl. No: 27</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- 28 -->
+        <div class="staff-card card-elevate card-spotlight bg-white p-6 rounded-2xl border border-amber-200/80 shadow-sm flex flex-col justify-between" data-category="prt" data-name="Chaithra B M" data-role="PRT">
+          <div>
+            <div class="flex items-center justify-between mb-3">
+              <span class="w-10 h-10 rounded-full bg-red-50 text-brand-maroon flex items-center justify-center font-bold text-sm"><i class="fa-solid fa-book-open"></i></span>
+              <span class="text-[10px] bg-red-50 text-brand-maroon font-extrabold px-2.5 py-0.5 rounded-full">PRT</span>
+            </div>
+            <h3 class="font-extrabold text-stone-900 text-base">Chaithra B M</h3>
+            <p class="text-xs text-stone-500 font-bold mt-0.5">Primary Teacher</p>
+            <div class="mt-4 pt-3 border-t border-stone-100 text-xs text-stone-600">
+              <p><strong>Qualification:</strong> B Com PTT</p>
+              <p class="text-[11px] text-stone-400 mt-0.5">Sl. No: 28</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- 29 -->
+        <div class="staff-card card-elevate card-spotlight bg-white p-6 rounded-2xl border border-amber-200/80 shadow-sm flex flex-col justify-between" data-category="prt" data-name="Vanitha N" data-role="PRT">
+          <div>
+            <div class="flex items-center justify-between mb-3">
+              <span class="w-10 h-10 rounded-full bg-red-50 text-brand-maroon flex items-center justify-center font-bold text-sm"><i class="fa-solid fa-book-open"></i></span>
+              <span class="text-[10px] bg-red-50 text-brand-maroon font-extrabold px-2.5 py-0.5 rounded-full">PRT</span>
+            </div>
+            <h3 class="font-extrabold text-stone-900 text-base">Vanitha N</h3>
+            <p class="text-xs text-stone-500 font-bold mt-0.5">Primary Teacher</p>
+            <div class="mt-4 pt-3 border-t border-stone-100 text-xs text-stone-600">
+              <p><strong>Qualification:</strong> B.Com B.Ed</p>
+              <p class="text-[11px] text-stone-400 mt-0.5">Sl. No: 29</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- 30 -->
+        <div class="staff-card card-elevate card-spotlight bg-white p-6 rounded-2xl border border-amber-200/80 shadow-sm flex flex-col justify-between" data-category="prt" data-name="Rashmi D N" data-role="PRT">
+          <div>
+            <div class="flex items-center justify-between mb-3">
+              <span class="w-10 h-10 rounded-full bg-red-50 text-brand-maroon flex items-center justify-center font-bold text-sm"><i class="fa-solid fa-book-open"></i></span>
+              <span class="text-[10px] bg-red-50 text-brand-maroon font-extrabold px-2.5 py-0.5 rounded-full">PRT</span>
+            </div>
+            <h3 class="font-extrabold text-stone-900 text-base">Rashmi D N</h3>
+            <p class="text-xs text-stone-500 font-bold mt-0.5">Primary Teacher</p>
+            <div class="mt-4 pt-3 border-t border-stone-100 text-xs text-stone-600">
+              <p><strong>Qualification:</strong> B.A B.Ed</p>
+              <p class="text-[11px] text-stone-400 mt-0.5">Sl. No: 30</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- 31 -->
+        <div class="staff-card card-elevate card-spotlight bg-white p-6 rounded-2xl border border-amber-200/80 shadow-sm flex flex-col justify-between" data-category="prt" data-name="Sujatha Kasheed" data-role="PRT">
+          <div>
+            <div class="flex items-center justify-between mb-3">
+              <span class="w-10 h-10 rounded-full bg-red-50 text-brand-maroon flex items-center justify-center font-bold text-sm"><i class="fa-solid fa-book-open"></i></span>
+              <span class="text-[10px] bg-red-50 text-brand-maroon font-extrabold px-2.5 py-0.5 rounded-full">PRT</span>
+            </div>
+            <h3 class="font-extrabold text-stone-900 text-base">Sujatha Kasheed</h3>
+            <p class="text-xs text-stone-500 font-bold mt-0.5">Primary Teacher</p>
+            <div class="mt-4 pt-3 border-t border-stone-100 text-xs text-stone-600">
+              <p><strong>Qualification:</strong> BA B.Ed</p>
+              <p class="text-[11px] text-stone-400 mt-0.5">Sl. No: 31</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- 32 -->
+        <div class="staff-card card-elevate card-spotlight bg-white p-6 rounded-2xl border border-amber-200/80 shadow-sm flex flex-col justify-between" data-category="prt" data-name="Moni Jaiswal" data-role="PRT">
+          <div>
+            <div class="flex items-center justify-between mb-3">
+              <span class="w-10 h-10 rounded-full bg-red-50 text-brand-maroon flex items-center justify-center font-bold text-sm"><i class="fa-solid fa-book-open"></i></span>
+              <span class="text-[10px] bg-red-50 text-brand-maroon font-extrabold px-2.5 py-0.5 rounded-full">PRT</span>
+            </div>
+            <h3 class="font-extrabold text-stone-900 text-base">Moni Jaiswal</h3>
+            <p class="text-xs text-stone-500 font-bold mt-0.5">Primary Teacher</p>
+            <div class="mt-4 pt-3 border-t border-stone-100 text-xs text-stone-600">
+              <p><strong>Qualification:</strong> M A</p>
+              <p class="text-[11px] text-stone-400 mt-0.5">Sl. No: 32</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- 33 -->
+        <div class="staff-card card-elevate card-spotlight bg-white p-6 rounded-2xl border border-amber-200/80 shadow-sm flex flex-col justify-between" data-category="prt" data-name="Anita Naganath Sanjiv" data-role="PRT">
+          <div>
+            <div class="flex items-center justify-between mb-3">
+              <span class="w-10 h-10 rounded-full bg-red-50 text-brand-maroon flex items-center justify-center font-bold text-sm"><i class="fa-solid fa-book-open"></i></span>
+              <span class="text-[10px] bg-red-50 text-brand-maroon font-extrabold px-2.5 py-0.5 rounded-full">PRT</span>
+            </div>
+            <h3 class="font-extrabold text-stone-900 text-base">Anita Naganath Sanjiv</h3>
+            <p class="text-xs text-stone-500 font-bold mt-0.5">Primary Teacher</p>
+            <div class="mt-4 pt-3 border-t border-stone-100 text-xs text-stone-600">
+              <p><strong>Qualification:</strong> B.E</p>
+              <p class="text-[11px] text-stone-400 mt-0.5">Sl. No: 33</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- 34 -->
+        <div class="staff-card card-elevate card-spotlight bg-white p-6 rounded-2xl border border-amber-200/80 shadow-sm flex flex-col justify-between" data-category="prt" data-name="Roopa S B" data-role="PRT">
+          <div>
+            <div class="flex items-center justify-between mb-3">
+              <span class="w-10 h-10 rounded-full bg-red-50 text-brand-maroon flex items-center justify-center font-bold text-sm"><i class="fa-solid fa-book-open"></i></span>
+              <span class="text-[10px] bg-red-50 text-brand-maroon font-extrabold px-2.5 py-0.5 rounded-full">PRT</span>
+            </div>
+            <h3 class="font-extrabold text-stone-900 text-base">Roopa S B</h3>
+            <p class="text-xs text-stone-500 font-bold mt-0.5">Primary Teacher</p>
+            <div class="mt-4 pt-3 border-t border-stone-100 text-xs text-stone-600">
+              <p><strong>Qualification:</strong> B.Sc B.Ed</p>
+              <p class="text-[11px] text-stone-400 mt-0.5">Sl. No: 34</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- 35 -->
+        <div class="staff-card card-elevate card-spotlight bg-white p-6 rounded-2xl border border-amber-200/80 shadow-sm flex flex-col justify-between" data-category="prt" data-name="Divya GV" data-role="PRT">
+          <div>
+            <div class="flex items-center justify-between mb-3">
+              <span class="w-10 h-10 rounded-full bg-red-50 text-brand-maroon flex items-center justify-center font-bold text-sm"><i class="fa-solid fa-book-open"></i></span>
+              <span class="text-[10px] bg-red-50 text-brand-maroon font-extrabold px-2.5 py-0.5 rounded-full">PRT</span>
+            </div>
+            <h3 class="font-extrabold text-stone-900 text-base">Divya GV</h3>
+            <p class="text-xs text-stone-500 font-bold mt-0.5">Primary Teacher</p>
+            <div class="mt-4 pt-3 border-t border-stone-100 text-xs text-stone-600">
+              <p><strong>Qualification:</strong> B.A. B.Ed</p>
+              <p class="text-[11px] text-stone-400 mt-0.5">Sl. No: 35</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- 36 -->
+        <div class="staff-card card-elevate card-spotlight bg-white p-6 rounded-2xl border border-amber-200/80 shadow-sm flex flex-col justify-between" data-category="prt" data-name="Nalini N" data-role="PRT">
+          <div>
+            <div class="flex items-center justify-between mb-3">
+              <span class="w-10 h-10 rounded-full bg-red-50 text-brand-maroon flex items-center justify-center font-bold text-sm"><i class="fa-solid fa-book-open"></i></span>
+              <span class="text-[10px] bg-red-50 text-brand-maroon font-extrabold px-2.5 py-0.5 rounded-full">PRT</span>
+            </div>
+            <h3 class="font-extrabold text-stone-900 text-base">Nalini N</h3>
+            <p class="text-xs text-stone-500 font-bold mt-0.5">Primary Teacher</p>
+            <div class="mt-4 pt-3 border-t border-stone-100 text-xs text-stone-600">
+              <p><strong>Qualification:</strong> BA D.Ed</p>
+              <p class="text-[11px] text-stone-400 mt-0.5">Sl. No: 36</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gradient-to-b from-stone-950 to-black text-white pt-14 pb-8 border-t-4 border-brand-gold">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 pb-10 border-b border-stone-800">
+        <div class="lg:col-span-2 space-y-3">
+          <div class="flex items-center gap-3">
+            <img src="assets/images/school-logo.png" alt="SVVK Logo" class="w-12 h-12 object-contain bg-white rounded-xl p-1 border-2 border-brand-gold">
+            <div>
+              <span class="font-sanskrit text-amber-300 text-xs font-semibold">॥ विद्या ददाति विनयम् ॥</span>
+              <h3 class="font-display font-bold text-lg text-white">Sri Vivekananda Vidya Kendra</h3>
+            </div>
+          </div>
+          <p class="text-xs text-stone-400 font-body leading-relaxed max-w-md">
+            Affiliated to CBSE, New Delhi (830680) &middot; School Code: 45776 &middot; Managed by Swamy Vivekananda Vidya Kendra Trust, Hoskote.
+          </p>
+        </div>
+        <div>
+          <h4 class="text-xs font-extrabold uppercase tracking-widest text-brand-gold mb-3">Quick Links</h4>
+          <ul class="space-y-1.5 text-xs text-stone-400">
+            <li><a href="index.html" class="hover:text-amber-300 transition">Home</a></li>
+            <li><a href="about.html" class="hover:text-amber-300 transition">About Us</a></li>
+            <li><a href="students.html" class="hover:text-amber-300 transition">Student Details (588)</a></li>
+            <li><a href="gallery.html" class="hover:text-amber-300 transition">Photo Gallery</a></li>
+            <li><a href="disclosure.html" class="hover:text-amber-300 transition">Mandatory Public Disclosure</a></li>
+            <li><a href="admin.html" class="hover:text-amber-300 transition">Admin Panel</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="text-xs font-extrabold uppercase tracking-widest text-brand-gold mb-3">Helpline &amp; Hours</h4>
+          <div class="space-y-1.5 text-xs text-stone-300">
+            <p><i class="fa-solid fa-mobile-screen text-amber-400 mr-2"></i> Admission: 8050209870</p>
+            <p><i class="fa-solid fa-phone text-amber-400 mr-2"></i> Landline: 08027931778</p>
+            <p><i class="fa-solid fa-envelope text-amber-400 mr-2"></i> svvkcbse@gmail.com</p>
+            <p class="text-stone-400 pt-1">Mon–Fri: 9:00 AM – 4:00 PM<br>Sat: 9:00 AM – 1:30 PM</p>
+          </div>
+        </div>
+      </div>
+      <div class="pt-6 flex flex-col md:flex-row items-center justify-between gap-3 text-xs text-stone-500">
+        <p class="font-display text-sm italic text-amber-200/90">“Arise, awake, and stop not till the goal is reached.” — Swami Vivekananda</p>
+        <p>&copy; 2026 Sri Vivekananda Vidya Kendra. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <button id="backToTop" aria-label="Scroll to top" class="fixed bottom-6 right-6 z-40 w-12 h-12 rounded-full bg-gradient-maroon text-amber-200 shadow-xl flex items-center justify-center opacity-0 pointer-events-none translate-y-4 transition-all duration-300 hover:scale-110 hover:text-white">
+    <svg class="absolute inset-0 w-12 h-12 -rotate-90 pointer-events-none" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="20" fill="none" stroke="rgba(236,192,92,0.22)" stroke-width="2.5"/><circle id="backToTopRing" cx="24" cy="24" r="20" fill="none" stroke="#ecc05c" stroke-width="2.5" stroke-linecap="round"/></svg>
+    <i class="fa-solid fa-arrow-up relative z-10"></i>
+  </button>
+
+  <script src="assets/js/main.js?v=20261130"></script>
+</body>
+</html>

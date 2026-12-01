@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Details & Demographics | Sri Vivekananda Vidya Kendra</title>
+  <meta name="description" content="Class-wise student strength and demographic details of Sri Vivekananda Vidya Kendra, Hoskote (CBSE Board).">
+  <link rel="icon" type="image/png" href="assets/images/school-logo.png">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              maroon: '#cc0000',
+              maroonDark: '#990000',
+              maroonLight: '#e61919',
+              saffron: '#d9380b',
+              saffronLight: '#f25c2a',
+              gold: '#c8921a',
+              goldLight: '#ecc05c',
+              cream: '#fafafa',
+              sand: '#f2f2f4'
+            }
+          },
+          fontFamily: {
+            display: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            script: ['"Sacramento"', 'cursive'],
+            sanskrit: ['"Tiro Devanagari Sanskrit"', 'serif'],
+            sans: ['"Plus Jakarta Sans"', '"Mukta"', 'sans-serif'],
+            body: ['"Mukta"', 'sans-serif']
+          }
+        }
+      }
+    }
+  </script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="assets/css/custom.css?v=20261130">
+</head>
+<body class="bg-brand-cream text-stone-800 antialiased selection:bg-brand-maroon selection:text-white">
+
+  <div id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- ================= GURUKUL-STYLE TWO-TIER HEADER: WHITE UTILITY BAR ================= -->
+  <div class="bg-white text-[#cc0000] text-xs py-2 px-4 border-b border-stone-200 relative z-30">
+    <div class="max-w-7xl mx-auto flex items-center justify-between gap-4">
+      <div class="flex items-center gap-2.5 overflow-hidden flex-1 min-w-0">
+        <span class="inline-flex items-center gap-1.5 bg-[#cc0000] text-white text-[10px] font-extrabold uppercase tracking-wider px-2.5 py-0.5 rounded-full shrink-0">
+          <span class="w-1.5 h-1.5 rounded-full bg-white animate-pulse"></span> Admissions 2027–28
+        </span>
+        <div class="overflow-hidden w-full">
+          <div class="ticker-track font-semibold gap-10 text-stone-700">
+            <span data-cms="site.tickerText">Admissions open for Bal Vatika to Class 10 &middot; 100% CBSE Results for 7 Consecutive Years &middot; Admission Enquiry: 8050209870 &middot; Landline: 08027931778</span>
+            <span>Admissions open for Bal Vatika to Class 10 &middot; 100% CBSE Results for 7 Consecutive Years &middot; Admission Enquiry: 8050209870 &middot; Landline: 08027931778</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hidden md:flex items-center gap-4 text-[11px] font-bold text-[#cc0000] shrink-0">
+        <a href="events.html" class="hover:underline">News &amp; Events</a>
+        <a href="affiliation.html" class="hover:underline">Affiliation</a>
+        <a href="tel:+918050209870" data-cms-tel="admission" class="hover:underline flex items-center gap-1">
+          <i class="fa-solid fa-phone text-[10px]"></i> 8050209870
+        </a>
+        <a href="admin.html" class="inline-flex items-center gap-1 bg-red-50 hover:bg-[#cc0000] text-[#cc0000] hover:text-white px-2.5 py-0.5 rounded-full border border-red-200 transition">
+          <i class="fa-solid fa-sliders text-[10px]"></i> Admin
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= MAIN VIBRANT RED NAVIGATION BAR ================= -->
+  <header id="mainNav" class="sticky top-0 z-40 glass-nav text-white shadow-md">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between min-h-[68px] lg:min-h-[82px] py-1.5 gap-4">
+        <a href="index.html" class="flex items-center gap-3 group shrink-0 py-1">
+          <div class="w-10 h-10 sm:w-11 sm:h-11 rounded-full bg-white p-0.5 flex items-center justify-center shrink-0 shadow-sm ring-1 ring-white/40">
+            <img src="assets/images/school-logo.png" alt="Sri Vivekananda Vidya Kendra Logo" class="w-full h-full object-contain rounded-full">
+          </div>
+          <div>
+            <div class="flex items-center gap-1.5">
+              <span class="font-sanskrit text-amber-200 text-[10px] sm:text-[11px] font-bold" data-cms="site.motto">॥ विद्या ददाति विनयम् ॥</span>
+              <span class="hidden sm:inline-block text-[9px] font-extrabold text-white bg-white/20 border border-white/30 px-1.5 py-0.5 rounded">CBSE 830680</span>
+            </div>
+            <h1 class="font-display text-base sm:text-xl font-bold text-white leading-tight group-hover:text-amber-100 transition-colors" data-cms="site.schoolName">
+              Sri Vivekananda Vidya Kendra
+            </h1>
+            <p class="hidden sm:block text-[10px] text-white/95 font-medium leading-tight mt-0.5 whitespace-pre-line" data-cms="site.address">Affiliated to CBSE, New Delhi&#10;Sri Rama Krishna Road, Sir M.V. Extension, Hoskote</p>
+          </div>
+        </a>
+
+        <nav class="hidden lg:flex items-center gap-2.5 xl:gap-4 text-xs xl:text-[13px] font-semibold text-white whitespace-nowrap">
+          <a href="index.html" class="nav-link-anim hover:text-white/90 transition">Home</a>
+          <a href="about.html" class="nav-link-anim hover:text-white/90 transition">About Us</a>
+          <a href="infrastructure.html" class="nav-link-anim hover:text-white/90 transition">Facilities</a>
+          <a href="staff.html" class="nav-link-anim hover:text-white/90 transition">Faculty</a>
+          <a href="students.html" class="border-b-2 border-white pb-0.5">Students</a>
+          <a href="gallery.html" class="nav-link-anim hover:text-white/90 transition">Gallery</a>
+          <a href="disclosure.html" class="nav-link-anim hover:text-white/90 transition">Mandatory Public Disclosure</a>
+          <a href="contact.html" class="nav-link-anim hover:text-white/90 transition">Contact</a>
+        </nav>
+
+        <div class="flex items-center gap-2.5 shrink-0">
+          <button type="button" data-open-search aria-label="Quick search" title="Search campus (Ctrl+K)" class="p-2 rounded-full bg-white/15 hover:bg-white text-white hover:text-[#cc0000] border border-white/30 transition">
+            <i class="fa-solid fa-magnifying-glass text-sm"></i>
+          </button>
+          <a href="index.html#admission" class="hidden sm:inline-flex items-center gap-2 border border-white/85 bg-transparent hover:bg-white text-white hover:text-[#cc0000] font-semibold text-xs px-4 py-2 transition">
+            <span>Apply Online</span>
+          </a>
+          <button id="mobileMenuBtn" aria-label="Open menu" class="lg:hidden p-2 rounded-xl text-white hover:bg-white/15">
+            <i class="fa-solid fa-bars text-xl"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer -->
+  <div id="mobileMenu" class="fixed inset-0 z-[60] bg-stone-950/60 backdrop-blur-sm transition-transform duration-300 translate-x-full">
+    <div class="absolute right-0 top-0 bottom-0 w-80 bg-white shadow-2xl p-6 flex flex-col justify-between overflow-y-auto">
+      <div>
+        <div class="flex items-center justify-between pb-4 border-b border-stone-200">
+          <div class="flex items-center gap-2.5"><img src="assets/images/school-logo.png" alt="Logo" class="w-10 h-10 object-contain"><div><h2 class="font-display font-bold text-base text-stone-900">SVVK Hoskote</h2><span class="text-[10px] text-[#cc0000] font-bold">CBSE 830680</span></div></div>
+          <button id="closeMobileMenu" aria-label="Close menu" class="p-2 text-stone-500"><i class="fa-solid fa-xmark text-lg"></i></button>
+        </div>
+        <nav class="mt-6 flex flex-col gap-2 text-sm font-semibold text-stone-800">
+          <a href="index.html" class="mobile-nav-link py-2.5 px-3 rounded-xl hover:bg-stone-50">Home</a>
+          <a href="about.html" class="mobile-nav-link py-2.5 px-3 rounded-xl hover:bg-stone-50">About Us</a>
+          <a href="infrastructure.html" class="mobile-nav-link py-2.5 px-3 rounded-xl hover:bg-stone-50">Campus &amp; Facilities</a>
+          <a href="staff.html" class="mobile-nav-link py-2.5 px-3 rounded-xl hover:bg-stone-50">Faculty (36)</a>
+          <a href="students.html" class="mobile-nav-link py-2.5 px-3 rounded-xl bg-red-50 text-[#cc0000]">Students (588)</a>
+          <a href="gallery.html" class="mobile-nav-link py-2.5 px-3 rounded-xl hover:bg-stone-50">Photo Gallery</a>
+          <a href="events.html" class="mobile-nav-link py-2.5 px-3 rounded-xl hover:bg-stone-50">News &amp; Events</a>
+          <a href="disclosure.html" class="mobile-nav-link py-2.5 px-3 rounded-xl hover:bg-stone-50">Mandatory Public Disclosure</a>
+          <a href="affiliation.html" class="mobile-nav-link py-2.5 px-3 rounded-xl hover:bg-stone-50">Affiliation Status</a>
+          <a href="contact.html" class="mobile-nav-link py-2.5 px-3 rounded-xl hover:bg-stone-50">Contact Us</a>
+          <a href="admin.html" class="mobile-nav-link py-2.5 px-3 rounded-xl bg-stone-900 text-white mt-2">Admin Panel</a>
+        </nav>
+      </div>
+      <a href="index.html#admission" class="block w-full text-center bg-[#cc0000] text-white py-3 rounded-xl font-bold text-sm">Admissions 2027–28</a>
+    </div>
+  </div>
+
+  <!-- Page Header -->
+  <section class="bg-gradient-hero bg-heritage-grid py-14 border-b border-amber-200/70">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center max-w-3xl reveal reveal-up">
+      <span class="text-brand-saffron font-bold text-xs uppercase tracking-widest bg-amber-100 px-3.5 py-1 rounded-full border border-amber-200">Student Strength &amp; Enrollment</span>
+      <h2 class="font-display text-4xl sm:text-5xl font-bold text-stone-900 mt-4 tracking-tight">Class-Wise Student Distribution</h2>
+      <p class="text-stone-600 font-body text-sm sm:text-base mt-3 leading-relaxed">
+        Official class-wise strength of Sri Vivekananda Vidya Kendra, Hoskote under the Central Board of Secondary Education (CBSE Board).
+      </p>
+    </div>
+  </section>
+
+  <!-- Big Stats Overview Cards -->
+  <section id="statsSection" class="py-12 bg-white border-b border-amber-200/60">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div id="cmsStudentsOverview" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-5 text-center">
+        <div class="card-elevate bg-gradient-royal text-white p-6 rounded-3xl shadow-lg border border-amber-900 reveal reveal-up" data-delay="0">
+          <div class="font-display text-4xl sm:text-5xl font-bold text-amber-300"><span class="stat-counter" data-target="588">588</span></div>
+          <p class="text-xs sm:text-sm font-bold uppercase tracking-wider text-amber-100 mt-1">Total Enrolled</p>
+          <p class="text-[11px] text-amber-200/75 mt-0.5">Balavatika to Grade 10</p>
+        </div>
+        <div class="card-elevate bg-brand-cream p-6 rounded-3xl shadow-sm border border-amber-200 reveal reveal-up" data-delay="60">
+          <div class="font-display text-4xl sm:text-5xl font-bold text-brand-saffron"><span class="stat-counter" data-target="247">247</span></div>
+          <p class="text-xs sm:text-sm font-bold text-stone-900 uppercase tracking-wider mt-1">Foundational</p>
+          <p class="text-[11px] text-stone-500 mt-0.5">3 yrs Balavatika + Grade 1, 2</p>
+        </div>
+        <div class="card-elevate bg-brand-cream p-6 rounded-3xl shadow-sm border border-amber-200 reveal reveal-up" data-delay="120">
+          <div class="font-display text-4xl sm:text-5xl font-bold text-brand-maroon"><span class="stat-counter" data-target="152">152</span></div>
+          <p class="text-xs sm:text-sm font-bold text-stone-900 uppercase tracking-wider mt-1">Preparatory</p>
+          <p class="text-[11px] text-stone-500 mt-0.5">Grade 3, 4 &amp; 5</p>
+        </div>
+        <div class="card-elevate bg-brand-cream p-6 rounded-3xl shadow-sm border border-amber-200 reveal reveal-up" data-delay="180">
+          <div class="font-display text-4xl sm:text-5xl font-bold text-amber-700"><span class="stat-counter" data-target="124">124</span></div>
+          <p class="text-xs sm:text-sm font-bold text-stone-900 uppercase tracking-wider mt-1">Middle Stage</p>
+          <p class="text-[11px] text-stone-500 mt-0.5">Grade 6, 7 &amp; 8</p>
+        </div>
+        <div class="card-elevate bg-brand-cream p-6 rounded-3xl shadow-sm border border-amber-200 reveal reveal-up" data-delay="240">
+          <div class="font-display text-4xl sm:text-5xl font-bold text-emerald-600"><span class="stat-counter" data-target="65">65</span></div>
+          <p class="text-xs sm:text-sm font-bold text-stone-900 uppercase tracking-wider mt-1">Secondary</p>
+          <p class="text-[11px] text-stone-500 mt-0.5">Grade 9 &amp; 10</p>
+        </div>
+      </div>
+      <div class="mt-8 bg-brand-cream rounded-3xl border border-amber-200 p-6 space-y-4">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <h3 class="font-display text-xl font-bold text-stone-900">NEP Stage-Wise Enrollment Distribution (<span id="cmsStudentBarTotal">588</span> Students)</h3>
+          <span class="text-xs font-bold text-brand-maroon">100% CBSE Verified</span>
+        </div>
+        <div id="cmsStudentBars" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 text-xs">
+          <div class="bg-white p-4 rounded-2xl border border-amber-200/80 space-y-2">
+            <div class="flex justify-between font-bold"><span>Foundational Stage</span><span class="text-brand-saffron">247 (42%)</span></div>
+            <p class="text-[11px] text-stone-500">3 yrs Balavatika + Grade 1, 2</p>
+            <div class="h-2.5 rounded-full bg-stone-100 overflow-hidden"><div class="bar-animate h-full bg-brand-saffron rounded-full" style="width:0%" data-bar-width="42%"></div></div>
+          </div>
+          <div class="bg-white p-4 rounded-2xl border border-amber-200/80 space-y-2">
+            <div class="flex justify-between font-bold"><span>Preparatory Stage</span><span class="text-brand-maroon">152 (26%)</span></div>
+            <p class="text-[11px] text-stone-500">Grade 3, 4 &amp; 5</p>
+            <div class="h-2.5 rounded-full bg-stone-100 overflow-hidden"><div class="bar-animate h-full bg-brand-maroon rounded-full" style="width:0%" data-bar-width="26%"></div></div>
+          </div>
+          <div class="bg-white p-4 rounded-2xl border border-amber-200/80 space-y-2">
+            <div class="flex justify-between font-bold"><span>Middle Stage</span><span class="text-amber-700">124 (21%)</span></div>
+            <p class="text-[11px] text-stone-500">Grade 6, 7 &amp; 8</p>
+            <div class="h-2.5 rounded-full bg-stone-100 overflow-hidden"><div class="bar-animate h-full bg-brand-gold rounded-full" style="width:0%" data-bar-width="21%"></div></div>
+          </div>
+          <div class="bg-white p-4 rounded-2xl border border-amber-200/80 space-y-2">
+            <div class="flex justify-between font-bold"><span>Secondary Stage</span><span class="text-emerald-600">65 (11%)</span></div>
+            <p class="text-[11px] text-stone-500">Grade 9 &amp; 10</p>
+            <div class="h-2.5 rounded-full bg-stone-100 overflow-hidden"><div class="bar-animate h-full bg-emerald-600 rounded-full" style="width:0%" data-bar-width="11%"></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Student Council Leadership Spotlight (Head Boy) -->
+  <section class="py-12 bg-gradient-hero border-b border-stone-200">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="bg-white rounded-3xl border border-stone-200 shadow-lg p-6 sm:p-10 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+        <div class="lg:col-span-5 flex flex-col items-center">
+          <div class="w-60 sm:w-72 rounded-2xl overflow-hidden border border-stone-200 bg-stone-50 shadow-md">
+            <img src="assets/images/campus/photo-04.jpg" alt="SVVK School Head Boy" class="w-full aspect-[4/5] object-contain object-bottom bg-white">
+            <div class="bg-gradient-maroon text-white px-4 py-2.5 text-center">
+              <p class="text-xs font-extrabold uppercase tracking-wider">School Head Boy</p>
+              <p class="text-[11px] text-amber-200">Student Council Leadership &middot; SVVK</p>
+            </div>
+          </div>
+        </div>
+        <div class="lg:col-span-7 space-y-4">
+          <span class="inline-flex items-center gap-2 bg-red-50 text-[#cc0000] text-xs font-extrabold px-3.5 py-1 rounded-full border border-red-200">
+            <i class="fa-solid fa-award"></i> Student Leadership &amp; Prefectorial Board
+          </span>
+          <h3 class="font-display text-3xl sm:text-4xl font-bold text-stone-900">Empowering Confident Student Leaders</h3>
+          <p class="text-sm sm:text-base text-stone-600 font-body leading-relaxed">
+            Guided by Swami Vivekananda’s timeless ideal of character and service, SVVK’s elected Student Council—led by our School Head Boy—coordinates daily morning assemblies, house competitions, national parade contingents, and student mentorship across campus.
+          </p>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
+            <div class="rounded-2xl overflow-hidden border border-stone-200 shadow-sm bg-stone-50">
+              <img src="assets/images/campus/photo-12.jpg" alt="Head Boy Leading Ceremonial Parade" class="w-full h-36 object-cover object-center">
+              <p class="px-3 py-2 text-xs font-bold text-stone-800">Leading Ceremonial School Parade</p>
+            </div>
+            <div class="p-4 rounded-2xl bg-brand-cream border border-amber-200 flex flex-col justify-center space-y-2">
+              <p class="text-xs font-extrabold text-[#cc0000] uppercase tracking-wider">Core Responsibilities</p>
+              <ul class="text-xs text-stone-700 space-y-1 font-medium">
+                <li><i class="fa-solid fa-circle-check text-emerald-600 mr-1.5"></i>Morning Prayer &amp; Pledge Assemblies</li>
+                <li><i class="fa-solid fa-circle-check text-emerald-600 mr-1.5"></i>Marching Band &amp; Parade Contingents</li>
+                <li><i class="fa-solid fa-circle-check text-emerald-600 mr-1.5"></i>House Discipline &amp; Campus Events</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Detailed Table -->
+  <section class="py-14 bg-brand-cream bg-heritage-dots">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 reveal reveal-up">
+      <div id="cmsStageFilterBtns" class="flex flex-wrap items-center justify-center gap-2 mb-6">
+        <button type="button" data-wing="all" class="wing-filter-btn px-4 py-2 rounded-full text-xs font-bold bg-brand-maroon text-white shadow-md transition">All Stages (588)</button>
+        <button type="button" data-wing="foundational" class="wing-filter-btn px-4 py-2 rounded-full text-xs font-bold bg-white text-stone-700 border border-amber-200 hover:bg-amber-50 transition">Foundational (247)</button>
+        <button type="button" data-wing="preparatory" class="wing-filter-btn px-4 py-2 rounded-full text-xs font-bold bg-white text-stone-700 border border-amber-200 hover:bg-amber-50 transition">Preparatory (152)</button>
+        <button type="button" data-wing="middle" class="wing-filter-btn px-4 py-2 rounded-full text-xs font-bold bg-white text-stone-700 border border-amber-200 hover:bg-amber-50 transition">Middle (124)</button>
+        <button type="button" data-wing="secondary" class="wing-filter-btn px-4 py-2 rounded-full text-xs font-bold bg-white text-stone-700 border border-amber-200 hover:bg-amber-50 transition">Secondary (65)</button>
+      </div>
+      <div class="bg-white rounded-3xl border border-amber-200/80 shadow-xl overflow-hidden">
+        <div class="p-6 bg-gradient-royal text-white flex flex-col sm:flex-row justify-between items-start sm:items-center gap-2">
+          <div>
+            <h3 class="font-display font-bold text-2xl">Class-Wise Student Strength Table</h3>
+            <p class="text-xs text-amber-300">Central Board of Secondary Education (CBSE) &middot; NEP 5+3+3+4 Stages</p>
+          </div>
+          <span class="bg-emerald-500 text-white text-xs font-bold px-3 py-1 rounded-full">Active Academic Year</span>
+        </div>
+
+        <div class="overflow-x-auto">
+          <table class="w-full text-left text-xs sm:text-sm">
+            <thead class="bg-amber-50 text-stone-700 font-bold border-b border-stone-200 uppercase tracking-wider text-[11px]">
+              <tr>
+                <th class="py-3 px-6">Class / Standard</th>
+                <th class="py-3 px-6">Section</th>
+                <th class="py-3 px-6 text-right">Student Strength</th>
+              </tr>
+            </thead>
+            <tbody id="cmsStudentTableBody" class="divide-y divide-stone-100 text-stone-700">
+              <tr data-wing-row="foundational" class="bg-amber-50/60 font-bold text-brand-maroon"><td colspan="2" class="py-2.5 px-6"><i class="fa-solid fa-shapes mr-2 text-brand-saffron"></i> Foundational Stage &mdash; 3 Years Balavatika (Pre School) + Grade 1 &amp; 2</td><td class="py-2.5 px-6 text-right">247</td></tr>
+              <tr data-wing-row="foundational"><td class="py-2.5 px-6 pl-10 text-stone-600">Bal Vatika 1 (Pre-KG)</td><td class="py-2.5 px-6">Main</td><td class="py-2.5 px-6 text-right font-semibold">17</td></tr>
+              <tr data-wing-row="foundational"><td class="py-2.5 px-6 pl-10 text-stone-600">Bal Vatika 2 (LKG)</td><td class="py-2.5 px-6">Section A</td><td class="py-2.5 px-6 text-right font-semibold">26</td></tr>
+              <tr data-wing-row="foundational"><td class="py-2.5 px-6 pl-10 text-stone-600">Bal Vatika 2 (LKG)</td><td class="py-2.5 px-6">Section B</td><td class="py-2.5 px-6 text-right font-semibold">24</td></tr>
+              <tr data-wing-row="foundational"><td class="py-2.5 px-6 pl-10 text-stone-600">Bal Vatika 3 (UKG)</td><td class="py-2.5 px-6">Section A</td><td class="py-2.5 px-6 text-right font-semibold">29</td></tr>
+              <tr data-wing-row="foundational"><td class="py-2.5 px-6 pl-10 text-stone-600">Bal Vatika 3 (UKG)</td><td class="py-2.5 px-6">Section B</td><td class="py-2.5 px-6 text-right font-semibold">27</td></tr>
+              <tr data-wing-row="foundational"><td class="py-2.5 px-6 pl-10 text-stone-600">Grade 1</td><td class="py-2.5 px-6">Section A</td><td class="py-2.5 px-6 text-right font-semibold">31</td></tr>
+              <tr data-wing-row="foundational"><td class="py-2.5 px-6 pl-10 text-stone-600">Grade 1</td><td class="py-2.5 px-6">Section B</td><td class="py-2.5 px-6 text-right font-semibold">31</td></tr>
+              <tr data-wing-row="foundational"><td class="py-2.5 px-6 pl-10 text-stone-600">Grade 2</td><td class="py-2.5 px-6">Section A</td><td class="py-2.5 px-6 text-right font-semibold">31</td></tr>
+              <tr data-wing-row="foundational"><td class="py-2.5 px-6 pl-10 text-stone-600">Grade 2</td><td class="py-2.5 px-6">Section B</td><td class="py-2.5 px-6 text-right font-semibold">31</td></tr>
+
+              <tr data-wing-row="preparatory" class="bg-amber-50/60 font-bold text-brand-maroon"><td colspan="2" class="py-2.5 px-6"><i class="fa-solid fa-book-open mr-2 text-brand-saffron"></i> Preparatory Stage &mdash; Grade 3, 4 &amp; 5</td><td class="py-2.5 px-6 text-right">152</td></tr>
+              <tr data-wing-row="preparatory"><td class="py-2.5 px-6 pl-10 text-stone-600">Grade 3</td><td class="py-2.5 px-6">Section A</td><td class="py-2.5 px-6 text-right font-semibold">22</td></tr>
+              <tr data-wing-row="preparatory"><td class="py-2.5 px-6 pl-10 text-stone-600">Grade 3</td><td class="py-2.5 px-6">Section B</td><td class="py-2.5 px-6 text-right font-semibold">22</td></tr>
+              <tr data-wing-row="preparatory"><td class="py-2.5 px-6 pl-10 text-stone-600">Grade 4</td><td class="py-2.5 px-6">Section A</td><td class="py-2.5 px-6 text-right font-semibold">26</td></tr>
+              <tr data-wing-row="preparatory"><td class="py-2.5 px-6 pl-10 text-stone-600">Grade 4</td><td class="py-2.5 px-6">Section B</td><td class="py-2.5 px-6 text-right font-semibold">26</td></tr>
+              <tr data-wing-row="preparatory"><td class="py-2.5 px-6 pl-10 text-stone-600">Grade 5</td><td class="py-2.5 px-6">Section A</td><td class="py-2.5 px-6 text-right font-semibold">28</td></tr>
+              <tr data-wing-row="preparatory"><td class="py-2.5 px-6 pl-10 text-stone-600">Grade 5</td><td class="py-2.5 px-6">Section B</td><td class="py-2.5 px-6 text-right font-semibold">28</td></tr>
+
+              <tr data-wing-row="middle" class="bg-amber-50/60 font-bold text-brand-maroon"><td colspan="2" class="py-2.5 px-6"><i class="fa-solid fa-compass mr-2 text-brand-saffron"></i> Middle Stage &mdash; Grade 6, 7 &amp; 8</td><td class="py-2.5 px-6 text-right">124</td></tr>
+              <tr data-wing-row="middle"><td class="py-2.5 px-6 pl-10 text-stone-600">Grade 6</td><td class="py-2.5 px-6">Standard</td><td class="py-2.5 px-6 text-right font-semibold">45</td></tr>
+              <tr data-wing-row="middle"><td class="py-2.5 px-6 pl-10 text-stone-600">Grade 7</td><td class="py-2.5 px-6">Standard</td><td class="py-2.5 px-6 text-right font-semibold">41</td></tr>
+              <tr data-wing-row="middle"><td class="py-2.5 px-6 pl-10 text-stone-600">Grade 8</td><td class="py-2.5 px-6">Standard</td><td class="py-2.5 px-6 text-right font-semibold">38</td></tr>
+
+              <tr data-wing-row="secondary" class="bg-amber-50/60 font-bold text-brand-maroon"><td colspan="2" class="py-2.5 px-6"><i class="fa-solid fa-graduation-cap mr-2 text-brand-saffron"></i> Secondary Stage &mdash; Grade 9 &amp; 10</td><td class="py-2.5 px-6 text-right">65</td></tr>
+              <tr data-wing-row="secondary"><td class="py-2.5 px-6 pl-10 text-stone-600">Grade 9</td><td class="py-2.5 px-6">Standard</td><td class="py-2.5 px-6 text-right font-semibold">28</td></tr>
+              <tr data-wing-row="secondary"><td class="py-2.5 px-6 pl-10 text-stone-600">Grade 10 (CBSE Board Exam)</td><td class="py-2.5 px-6">Standard</td><td class="py-2.5 px-6 text-right font-semibold">37</td></tr>
+            </tbody>
+            <tfoot class="bg-amber-100/80 border-t-2 border-amber-300 font-extrabold text-stone-900 text-sm">
+              <tr>
+                <td colspan="2" class="py-3.5 px-6 text-brand-maroon">Grand Total Student Strength</td>
+                <td id="cmsStudentGrandTotal" class="py-3.5 px-6 text-right text-brand-maroon text-base">588</td>
+              </tr>
+            </tfoot>
+          </table>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gradient-to-b from-stone-950 to-black text-white pt-14 pb-8 border-t-4 border-brand-gold">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 pb-10 border-b border-stone-800">
+        <div class="lg:col-span-2 space-y-3">
+          <div class="flex items-center gap-3">
+            <img src="assets/images/school-logo.png" alt="SVVK Logo" class="w-12 h-12 object-contain bg-white rounded-xl p-1 border-2 border-brand-gold">
+            <div>
+              <span class="font-sanskrit text-amber-300 text-xs font-semibold">॥ विद्या ददाति विनयम् ॥</span>
+              <h3 class="font-display font-bold text-lg text-white">Sri Vivekananda Vidya Kendra</h3>
+            </div>
+          </div>
+          <p class="text-xs text-stone-400 font-body leading-relaxed max-w-md">
+            Affiliated to CBSE, New Delhi (830680) &middot; School Code: 45776 &middot; Managed by Swamy Vivekananda Vidya Kendra Trust, Hoskote.
+          </p>
+        </div>
+        <div>
+          <h4 class="text-xs font-extrabold uppercase tracking-widest text-brand-gold mb-3">Quick Links</h4>
+          <ul class="space-y-1.5 text-xs text-stone-400">
+            <li><a href="index.html" class="hover:text-amber-300 transition">Home</a></li>
+            <li><a href="about.html" class="hover:text-amber-300 transition">About Us</a></li>
+            <li><a href="staff.html" class="hover:text-amber-300 transition">Faculty Directory (36)</a></li>
+            <li><a href="gallery.html" class="hover:text-amber-300 transition">Photo Gallery</a></li>
+            <li><a href="disclosure.html" class="hover:text-amber-300 transition">Mandatory Public Disclosure</a></li>
+            <li><a href="admin.html" class="hover:text-amber-300 transition">Admin Panel</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="text-xs font-extrabold uppercase tracking-widest text-brand-gold mb-3">Helpline &amp; Hours</h4>
+          <div class="space-y-1.5 text-xs text-stone-300">
+            <p><i class="fa-solid fa-mobile-screen text-amber-400 mr-2"></i> Admission: 8050209870</p>
+            <p><i class="fa-solid fa-phone text-amber-400 mr-2"></i> Landline: 08027931778</p>
+            <p><i class="fa-solid fa-envelope text-amber-400 mr-2"></i> svvkcbse@gmail.com</p>
+            <p class="text-stone-400 pt-1">Mon–Fri: 9:00 AM – 4:00 PM<br>Sat: 9:00 AM – 1:30 PM</p>
+          </div>
+        </div>
+      </div>
+      <div class="pt-6 flex flex-col md:flex-row items-center justify-between gap-3 text-xs text-stone-500">
+        <p class="font-display text-sm italic text-amber-200/90">“Arise, awake, and stop not till the goal is reached.” — Swami Vivekananda</p>
+        <p>&copy; 2026 Sri Vivekananda Vidya Kendra. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <button id="backToTop" aria-label="Scroll to top" class="fixed bottom-6 right-6 z-40 w-12 h-12 rounded-full bg-gradient-maroon text-amber-200 shadow-xl flex items-center justify-center opacity-0 pointer-events-none translate-y-4 transition-all duration-300 hover:scale-110 hover:text-white">
+    <svg class="absolute inset-0 w-12 h-12 -rotate-90 pointer-events-none" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="20" fill="none" stroke="rgba(236,192,92,0.22)" stroke-width="2.5"/><circle id="backToTopRing" cx="24" cy="24" r="20" fill="none" stroke="#ecc05c" stroke-width="2.5" stroke-linecap="round"/></svg>
+    <i class="fa-solid fa-arrow-up relative z-10"></i>
+  </button>
+
+  <script src="assets/js/main.js?v=20261130"></script>
+</body>
+</html>

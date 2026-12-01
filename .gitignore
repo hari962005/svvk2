@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.tmp
+.DS_Store
+.vercel/
+assets/data/admin-auth.json
+assets/data/enquiries.json

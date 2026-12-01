@@ -1,0 +1,22 @@
+services:
+  - type: web
+    name: svvk-hoskote-website
+    runtime: python
+    plan: free
+    buildCommand: ""
+    startCommand: python server.py
+    healthCheckPath: /api/health
+    envVars:
+      - key: PYTHONUNBUFFERED
+        value: "1"
+      - key: ADMIN_PASSCODE
+        value: svvk2026
+    # To persist Admin edits, enquiries & uploaded photos/PDFs across redeploys
+    # on a paid Render plan (Starter+), switch `plan: free` to `plan: starter`,
+    # uncomment the disk + SVVK_DATA_DIR below, and push to GitHub:
+    #   - key: SVVK_DATA_DIR
+    #     value: /var/data
+    # disk:
+    #   name: svvk-cms-data
+    #   mountPath: /var/data
+    #   sizeGB: 1

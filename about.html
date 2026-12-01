@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us | Sri Vivekananda Vidya Kendra Hoskote</title>
+  <meta name="description" content="Learn about Sri Vivekananda Vidya Kendra, Hoskote - our vision, mission, aims, objectives, and leadership philosophy guided by Swami Vivekananda.">
+  <link rel="icon" type="image/png" href="assets/images/school-logo.png">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              maroon: '#cc0000',
+              maroonDark: '#990000',
+              maroonLight: '#e61919',
+              saffron: '#d9380b',
+              saffronLight: '#f25c2a',
+              gold: '#c8921a',
+              goldLight: '#ecc05c',
+              cream: '#fafafa',
+              sand: '#f2f2f4'
+            }
+          },
+          fontFamily: {
+            display: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            script: ['"Sacramento"', 'cursive'],
+            sanskrit: ['"Tiro Devanagari Sanskrit"', 'serif'],
+            sans: ['"Plus Jakarta Sans"', '"Mukta"', 'sans-serif'],
+            body: ['"Mukta"', 'sans-serif']
+          }
+        }
+      }
+    }
+  </script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="assets/css/custom.css?v=20261130">
+</head>
+<body class="bg-brand-cream text-stone-800 antialiased selection:bg-brand-maroon selection:text-white">
+
+  <div id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- ================= GURUKUL-STYLE TWO-TIER HEADER: WHITE UTILITY BAR ================= -->
+  <div class="bg-white text-[#cc0000] text-xs py-2 px-4 border-b border-stone-200 relative z-30">
+    <div class="max-w-7xl mx-auto flex items-center justify-between gap-4">
+      <div class="flex items-center gap-2.5 overflow-hidden flex-1 min-w-0">
+        <span class="inline-flex items-center gap-1.5 bg-[#cc0000] text-white text-[10px] font-extrabold uppercase tracking-wider px-2.5 py-0.5 rounded-full shrink-0">
+          <span class="w-1.5 h-1.5 rounded-full bg-white animate-pulse"></span> Admissions 2027–28
+        </span>
+        <div class="overflow-hidden w-full">
+          <div class="ticker-track font-semibold gap-10 text-stone-700">
+            <span data-cms="site.tickerText">Admissions open for Bal Vatika to Class 10 &middot; 100% CBSE Results for 7 Consecutive Years &middot; Admission Enquiry: 8050209870 &middot; Landline: 08027931778</span>
+            <span>Admissions open for Bal Vatika to Class 10 &middot; 100% CBSE Results for 7 Consecutive Years &middot; Admission Enquiry: 8050209870 &middot; Landline: 08027931778</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hidden md:flex items-center gap-4 text-[11px] font-bold text-[#cc0000] shrink-0">
+        <a href="events.html" class="hover:underline">News &amp; Events</a>
+        <a href="affiliation.html" class="hover:underline">Affiliation</a>
+        <a href="tel:+918050209870" data-cms-tel="admission" class="hover:underline flex items-center gap-1">
+          <i class="fa-solid fa-phone text-[10px]"></i> 8050209870
+        </a>
+        <a href="admin.html" class="inline-flex items-center gap-1 bg-red-50 hover:bg-[#cc0000] text-[#cc0000] hover:text-white px-2.5 py-0.5 rounded-full border border-red-200 transition">
+          <i class="fa-solid fa-sliders text-[10px]"></i> Admin
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= MAIN VIBRANT RED NAVIGATION BAR ================= -->
+  <header id="mainNav" class="sticky top-0 z-40 glass-nav text-white shadow-md">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between min-h-[68px] lg:min-h-[82px] py-1.5 gap-4">
+        <a href="index.html" class="flex items-center gap-3 group shrink-0 py-1">
+          <div class="w-10 h-10 sm:w-11 sm:h-11 rounded-full bg-white p-0.5 flex items-center justify-center shrink-0 shadow-sm ring-1 ring-white/40">
+            <img src="assets/images/school-logo.png" alt="Sri Vivekananda Vidya Kendra Logo" class="w-full h-full object-contain rounded-full">
+          </div>
+          <div>
+            <div class="flex items-center gap-1.5">
+              <span class="font-sanskrit text-amber-200 text-[10px] sm:text-[11px] font-bold" data-cms="site.motto">॥ विद्या ददाति विनयम् ॥</span>
+              <span class="hidden sm:inline-block text-[9px] font-extrabold text-white bg-white/20 border border-white/30 px-1.5 py-0.5 rounded">CBSE 830680</span>
+            </div>
+            <h1 class="font-display text-base sm:text-xl font-bold text-white leading-tight group-hover:text-amber-100 transition-colors" data-cms="site.schoolName">
+              Sri Vivekananda Vidya Kendra
+            </h1>
+            <p class="hidden sm:block text-[10px] text-white/95 font-medium leading-tight mt-0.5 whitespace-pre-line" data-cms="site.address">Affiliated to CBSE, New Delhi&#10;Sri Rama Krishna Road, Sir M.V. Extension, Hoskote</p>
+          </div>
+        </a>
+
+        <nav class="hidden lg:flex items-center gap-2.5 xl:gap-4 text-xs xl:text-[13px] font-semibold text-white whitespace-nowrap">
+          <a href="index.html" class="nav-link-anim hover:text-white/90 transition">Home</a>
+          <a href="about.html" class="border-b-2 border-white pb-0.5">About Us</a>
+          <a href="infrastructure.html" class="nav-link-anim hover:text-white/90 transition">Facilities</a>
+          <a href="staff.html" class="nav-link-anim hover:text-white/90 transition">Faculty</a>
+          <a href="students.html" class="nav-link-anim hover:text-white/90 transition">Students</a>
+          <a href="gallery.html" class="nav-link-anim hover:text-white/90 transition">Gallery</a>
+          <a href="disclosure.html" class="nav-link-anim hover:text-white/90 transition">Mandatory Public Disclosure</a>
+          <a href="contact.html" class="nav-link-anim hover:text-white/90 transition">Contact</a>
+        </nav>
+
+        <div class="flex items-center gap-2.5 shrink-0">
+          <button type="button" data-open-search aria-label="Quick search" title="Search campus (Ctrl+K)" class="p-2 rounded-full bg-white/15 hover:bg-white text-white hover:text-[#cc0000] border border-white/30 transition">
+            <i class="fa-solid fa-magnifying-glass text-sm"></i>
+          </button>
+          <a href="index.html#admission" class="hidden sm:inline-flex items-center gap-2 border border-white/85 bg-transparent hover:bg-white text-white hover:text-[#cc0000] font-semibold text-xs px-4 py-2 transition">
+            <span>Apply Online</span>
+          </a>
+          <button id="mobileMenuBtn" aria-label="Open menu" class="lg:hidden p-2 rounded-xl text-white hover:bg-white/15">
+            <i class="fa-solid fa-bars text-xl"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer -->
+  <div id="mobileMenu" class="fixed inset-0 z-[60] bg-stone-950/60 backdrop-blur-sm transition-transform duration-300 translate-x-full">
+    <div class="absolute right-0 top-0 bottom-0 w-80 bg-white shadow-2xl p-6 flex flex-col justify-between overflow-y-auto">
+      <div>
+        <div class="flex items-center justify-between pb-4 border-b border-stone-200">
+          <div class="flex items-center gap-2.5"><img src="assets/images/school-logo.png" alt="Logo" class="w-10 h-10 object-contain"><div><h2 class="font-display font-bold text-base text-stone-900">SVVK Hoskote</h2><span class="text-[10px] text-[#cc0000] font-bold">CBSE 830680</span></div></div>
+          <button id="closeMobileMenu" aria-label="Close menu" class="p-2 text-stone-500"><i class="fa-solid fa-xmark text-lg"></i></button>
+        </div>
+        <nav class="mt-6 flex flex-col gap-2 text-sm font-semibold text-stone-800">
+          <a href="index.html" class="mobile-nav-link py-2.5 px-3 rounded-xl hover:bg-stone-50">Home</a>
+          <a href="about.html" class="mobile-nav-link py-2.5 px-3 rounded-xl bg-red-50 text-[#cc0000]">About Us</a>
+          <a href="infrastructure.html" class="mobile-nav-link py-2.5 px-3 rounded-xl hover:bg-stone-50">Campus &amp; Facilities</a>
+          <a href="staff.html" class="mobile-nav-link py-2.5 px-3 rounded-xl hover:bg-stone-50">Faculty (36)</a>
+          <a href="students.html" class="mobile-nav-link py-2.5 px-3 rounded-xl hover:bg-stone-50">Students (588)</a>
+          <a href="gallery.html" class="mobile-nav-link py-2.5 px-3 rounded-xl hover:bg-stone-50">Photo Gallery</a>
+          <a href="events.html" class="mobile-nav-link py-2.5 px-3 rounded-xl hover:bg-stone-50">News &amp; Events</a>
+          <a href="disclosure.html" class="mobile-nav-link py-2.5 px-3 rounded-xl hover:bg-stone-50">Mandatory Public Disclosure</a>
+          <a href="affiliation.html" class="mobile-nav-link py-2.5 px-3 rounded-xl hover:bg-stone-50">Affiliation Status</a>
+          <a href="contact.html" class="mobile-nav-link py-2.5 px-3 rounded-xl hover:bg-stone-50">Contact Us</a>
+          <a href="admin.html" class="mobile-nav-link py-2.5 px-3 rounded-xl bg-stone-900 text-white mt-2">Admin Panel</a>
+        </nav>
+      </div>
+      <a href="index.html#admission" class="block w-full text-center bg-[#cc0000] text-white py-3 rounded-xl font-bold text-sm">Admissions 2027–28</a>
+    </div>
+  </div>
+
+  <!-- Clean Light Header (Strictly Above Photos) -->
+  <section class="bg-gradient-hero py-10 sm:py-12 border-b border-stone-200">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-4 hero-stagger">
+      <span class="inline-block text-[#cc0000] font-bold text-xs uppercase tracking-widest bg-red-50 px-3.5 py-1 rounded-full border border-red-200">Our Heritage &amp; Philosophy</span>
+      <h2 class="font-display text-4xl sm:text-5xl font-bold tracking-tight text-stone-900">Learning with Purpose. Growing with Values.</h2>
+      <p class="text-stone-600 font-body text-base leading-relaxed max-w-2xl mx-auto">
+        Established with a noble pledge to deliver value-based, high-standard primary and secondary education to all strata of society in and around Hoskote.
+      </p>
+    </div>
+  </section>
+
+  <!-- Unfiltered Pure Full-Color Campus Slideshow -->
+  <section data-bg-slideshow data-interval="4500" class="py-10 bg-stone-50/70 border-b border-stone-200">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 space-y-4">
+      <div class="relative overflow-hidden h-72 sm:h-[26rem] lg:h-[31rem] rounded-3xl shadow-xl border border-stone-200 bg-white">
+        <div id="cmsBackgroundSlides" class="bg-slideshow-layer">
+          <div class="bg-slide is-active" data-title="SVVK Campus, Hoskote"><img src="assets/images/school-banner.jpg" alt="SVVK Campus"></div>
+          <div class="bg-slide" data-title="Marching Band &amp; Parade"><img src="assets/images/hgal6.jpg" alt="Marching Band"></div>
+          <div class="bg-slide" data-title="Morning Mass Assembly"><img src="assets/images/hgal4.jpg" alt="Morning Assembly"></div>
+        </div>
+        <button type="button" data-bg-prev aria-label="Previous slide" class="absolute left-3 sm:left-5 top-1/2 -translate-y-1/2 z-20 w-10 h-10 rounded-full bg-black/35 hover:bg-[#cc0000] text-white flex items-center justify-center border border-white/30 shadow transition"><i class="fa-solid fa-arrow-left text-xs"></i></button>
+        <button type="button" data-bg-next aria-label="Next slide" class="absolute right-3 sm:right-5 top-1/2 -translate-y-1/2 z-20 w-10 h-10 rounded-full bg-black/35 hover:bg-[#cc0000] text-white flex items-center justify-center border border-white/30 shadow transition"><i class="fa-solid fa-arrow-right text-xs"></i></button>
+      </div>
+
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 px-2">
+        <div class="flex items-center gap-3 min-w-0">
+          <span data-bg-counter class="text-xs font-mono font-bold bg-red-50 text-[#cc0000] px-2.5 py-1 rounded-full border border-red-200 shrink-0">01 / 05</span>
+          <h3 data-bg-title class="font-display text-lg sm:text-xl font-bold text-stone-900 truncate">SVVK Campus, Hoskote</h3>
+        </div>
+        <div class="inline-flex items-center gap-3 bg-stone-800/90 px-3.5 py-2 rounded-full border border-stone-700 self-start sm:self-auto shadow-sm">
+          <div data-bg-dots class="flex items-center gap-2"></div>
+          <button type="button" data-bg-pause aria-label="Pause slideshow" class="w-5 h-5 rounded-full bg-white/90 hover:bg-[#cc0000] text-stone-800 hover:text-white flex items-center justify-center text-[9px] transition"><i class="fa-solid fa-pause text-[9px]"></i></button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Welcome & Emblem -->
+  <section class="py-16 bg-white border-b border-amber-200/70">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+        <div class="lg:col-span-7 space-y-5">
+          <span class="text-brand-maroon font-bold text-xs uppercase tracking-wider bg-amber-50 px-3 py-1 rounded-full border border-amber-200">Welcome to SVVK</span>
+          <h3 class="font-display text-3xl sm:text-4xl font-bold text-stone-900">Promoting Academic Rigor &amp; Moral Excellence</h3>
+          <p class="text-stone-700 font-body text-base leading-relaxed">
+            Welcome to <strong>Sri Vivekananda Vidya Kendra</strong>. Our school promotes academic excellence, creating learning, knowledge, skills and values to be successful in an ever-changing world while nurturing the social, physical and intellectual development of each child.
+          </p>
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 pt-2">
+            <div class="p-4 rounded-2xl bg-brand-cream border border-amber-200 text-center"><i class="fa-solid fa-graduation-cap text-brand-maroon text-2xl mb-2"></i><h4 class="font-bold text-xs text-stone-900">Academic Excellence</h4><p class="text-[11px] text-stone-500 mt-1">100% Board Record</p></div>
+            <div class="p-4 rounded-2xl bg-brand-cream border border-amber-200 text-center"><i class="fa-solid fa-heart text-brand-saffron text-2xl mb-2"></i><h4 class="font-bold text-xs text-stone-900">Value-Based Learning</h4><p class="text-[11px] text-stone-500 mt-1">Vivekananda’s Ideals</p></div>
+            <div class="p-4 rounded-2xl bg-brand-cream border border-amber-200 text-center"><i class="fa-solid fa-child-reaching text-emerald-600 text-2xl mb-2"></i><h4 class="font-bold text-xs text-stone-900">Whole-Child Growth</h4><p class="text-[11px] text-stone-500 mt-1">Mind, Body &amp; Spirit</p></div>
+          </div>
+        </div>
+        <div class="lg:col-span-5 flex justify-center">
+          <div class="bg-brand-cream p-6 rounded-3xl border border-amber-200 shadow-lg max-w-sm w-full text-center space-y-3">
+            <img src="assets/images/school-logo.png" alt="SVVK Official Emblem" class="w-56 h-56 mx-auto object-contain">
+            <p class="text-xs font-bold text-brand-maroon uppercase tracking-wider">Virtue &middot; Knowledge &middot; Excellence</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4 Guiding Principles -->
+  <section id="vision" class="py-16 bg-brand-cream bg-heritage-dots">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-12">
+        <span class="text-brand-saffron font-bold text-xs uppercase tracking-widest bg-amber-100 px-3.5 py-1 rounded-full border border-amber-200">What Guides Us</span>
+        <h2 class="font-display text-3xl sm:text-4xl font-bold text-stone-900 mt-3">Our Purpose &amp; Principles</h2>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+        <div class="card-elevate bg-white p-8 rounded-3xl border border-amber-200 shadow-sm space-y-3">
+          <div class="flex items-center justify-between"><div class="w-12 h-12 rounded-2xl bg-amber-100 text-brand-maroon flex items-center justify-center text-xl"><i class="fa-solid fa-eye"></i></div><span class="font-display text-4xl font-bold text-amber-200">01</span></div>
+          <h3 class="text-xl font-extrabold text-stone-900">Our Vision</h3>
+          <p class="text-stone-700 font-body text-sm leading-relaxed">Promoting ideals of <strong>secularism, humanism and scientific spirit</strong> enshrined in the Constitution of India, imparting value-based primary and secondary education to all at a reasonable cost.</p>
+        </div>
+        <div class="card-elevate bg-white p-8 rounded-3xl border border-amber-200 shadow-sm space-y-3">
+          <div class="flex items-center justify-between"><div class="w-12 h-12 rounded-2xl bg-amber-100 text-brand-saffron flex items-center justify-center text-xl"><i class="fa-solid fa-bullseye"></i></div><span class="font-display text-4xl font-bold text-amber-200">02</span></div>
+          <h3 class="text-xl font-extrabold text-stone-900">Our Aim</h3>
+          <p class="text-stone-700 font-body text-sm leading-relaxed">To help each individual to <strong>progress and perfect</strong>. Our aims set meaningful purpose and clear goals for teachers and learners together.</p>
+        </div>
+        <div class="card-elevate bg-white p-8 rounded-3xl border border-amber-200 shadow-sm space-y-3">
+          <div class="flex items-center justify-between"><div class="w-12 h-12 rounded-2xl bg-emerald-50 text-emerald-600 flex items-center justify-center text-xl"><i class="fa-solid fa-compass"></i></div><span class="font-display text-4xl font-bold text-amber-200">03</span></div>
+          <h3 class="text-xl font-extrabold text-stone-900">Our Mission</h3>
+          <ul class="space-y-2 text-xs sm:text-sm text-stone-700 font-body">
+            <li class="flex items-start gap-2"><i class="fa-solid fa-check text-brand-gold mt-1"></i> Imparts value-based education with a long-term perspective.</li>
+            <li class="flex items-start gap-2"><i class="fa-solid fa-check text-brand-gold mt-1"></i> Develops a spirit of social service and empathy.</li>
+            <li class="flex items-start gap-2"><i class="fa-solid fa-check text-brand-gold mt-1"></i> Follows the updated CBSE curriculum for higher study readiness.</li>
+          </ul>
+        </div>
+        <div class="card-elevate bg-white p-8 rounded-3xl border border-amber-200 shadow-sm space-y-3">
+          <div class="flex items-center justify-between"><div class="w-12 h-12 rounded-2xl bg-purple-50 text-purple-600 flex items-center justify-center text-xl"><i class="fa-solid fa-list-check"></i></div><span class="font-display text-4xl font-bold text-amber-200">04</span></div>
+          <h3 class="text-xl font-extrabold text-stone-900">Our Objectives</h3>
+          <ul class="space-y-2 text-xs sm:text-sm text-stone-700 font-body">
+            <li class="flex items-start gap-2"><i class="fa-solid fa-check text-brand-gold mt-1"></i> Clear policy direction rooted in ethical educational outcomes.</li>
+            <li class="flex items-start gap-2"><i class="fa-solid fa-check text-brand-gold mt-1"></i> Active support for athletics, yoga, arts, and extra-curriculars.</li>
+            <li class="flex items-start gap-2"><i class="fa-solid fa-check text-brand-gold mt-1"></i> Continuous curriculum evaluation encouraging student creativity.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Leadership Section (Hydrated cleanly by CMS + static defaults) -->
+  <section id="leadership" class="py-16 bg-white border-t border-amber-200/70">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
+      <div class="text-center max-w-2xl mx-auto">
+        <span class="text-brand-saffron font-bold text-xs uppercase tracking-widest bg-amber-100 px-3.5 py-1 rounded-full border border-amber-200">School Leadership</span>
+        <h2 class="font-display text-3xl sm:text-4xl font-bold text-stone-900 mt-3">Dedicated Administration &amp; Principal</h2>
+      </div>
+      <div id="cmsLeadershipList" class="space-y-8">
+        <!-- Rendered from site-content.json via main.js AND statically seeded fallback -->
+        <div class="card-elevate bg-brand-cream p-6 sm:p-10 rounded-3xl border border-amber-200 shadow-sm">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+            <div class="lg:col-span-8 space-y-3 order-2 lg:order-1">
+              <span class="text-xs font-bold uppercase text-brand-maroon">From the Secretary’s Desk</span>
+              <h3 class="font-display text-2xl font-bold text-stone-900">S. Nagaraja Guptha</h3>
+              <p class="text-sm text-stone-700 font-body leading-relaxed border-l-4 border-brand-maroon pl-4">“It is very difficult to establish and run an educational institution which would provide value-based education. The school is established with a vision and pledge to provide value-based education, catering to the needs of villages on and around Hoskote. The main focus is the all-round development of the child.”</p>
+            </div>
+            <div class="lg:col-span-4 flex justify-center order-1 lg:order-2">
+              <img src="assets/images/secretary.jpg" alt="S. Nagaraja Guptha" class="w-48 aspect-square rounded-2xl object-cover object-top border-4 border-white shadow-md">
+            </div>
+          </div>
+        </div>
+
+        <div class="card-elevate bg-brand-cream p-6 sm:p-10 rounded-3xl border border-amber-200 shadow-sm">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+            <div class="lg:col-span-4 flex justify-center">
+              <img src="assets/images/principal-jalajakshi.jpg" alt="Smt. Jalajakshi K." class="w-48 aspect-square rounded-2xl object-cover object-top border-4 border-white shadow-md">
+            </div>
+            <div class="lg:col-span-8 space-y-3">
+              <span class="text-xs font-bold uppercase text-brand-saffron">Message from the Principal</span>
+              <h3 class="font-display text-2xl font-bold text-stone-900">Smt. Jalajakshi K. &mdash; Principal’s Note</h3>
+              <p class="text-sm text-stone-700 font-body leading-relaxed border-l-4 border-brand-saffron pl-4">At Swamy Vivekananda Vidya Kendra, education goes far beyond textbooks—it is a sacred journey of awakening character, curiosity, and compassion in every child.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gradient-to-b from-stone-950 to-black text-white pt-14 pb-8 border-t-4 border-brand-gold">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 pb-10 border-b border-stone-800">
+        <div class="lg:col-span-2 space-y-3">
+          <div class="flex items-center gap-3">
+            <img src="assets/images/school-logo.png" alt="SVVK Logo" class="w-12 h-12 object-contain bg-white rounded-xl p-1 border-2 border-brand-gold">
+            <div><span class="font-sanskrit text-amber-300 text-xs font-semibold">॥ विद्या ददाति विनयम् ॥</span><h3 class="font-display font-bold text-lg text-white">Sri Vivekananda Vidya Kendra</h3></div>
+          </div>
+          <p class="text-xs text-stone-400 font-body max-w-md">Affiliated to CBSE, New Delhi (830680) &middot; School Code: 45776 &middot; Managed by Swamy Vivekananda Vidya Kendra Trust, Hoskote.</p>
+        </div>
+        <div>
+          <h4 class="text-xs font-extrabold uppercase tracking-widest text-brand-gold mb-3">Quick Links</h4>
+          <ul class="space-y-1.5 text-xs text-stone-400">
+            <li><a href="index.html" class="hover:text-amber-300">Home</a></li>
+            <li><a href="infrastructure.html" class="hover:text-amber-300">Facilities</a></li>
+            <li><a href="staff.html" class="hover:text-amber-300">Faculty Directory</a></li>
+            <li><a href="disclosure.html" class="hover:text-amber-300">Mandatory Public Disclosure</a></li>
+            <li><a href="admin.html" class="hover:text-amber-300">Admin Panel</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="text-xs font-extrabold uppercase tracking-widest text-brand-gold mb-3">Helpline &amp; Hours</h4>
+          <div class="space-y-1.5 text-xs text-stone-300">
+            <p><i class="fa-solid fa-mobile-screen text-amber-400 mr-2"></i> 8050209870</p>
+            <p><i class="fa-solid fa-phone text-amber-400 mr-2"></i> 08027931778</p>
+            <p><i class="fa-solid fa-envelope text-amber-400 mr-2"></i> svvkcbse@gmail.com</p>
+            <p class="text-stone-400 pt-1">Mon–Fri: 9:00 AM – 4:00 PM<br>Sat: 9:00 AM – 1:30 PM</p>
+          </div>
+        </div>
+      </div>
+      <div class="pt-6 flex flex-col md:flex-row items-center justify-between gap-3 text-xs text-stone-500">
+        <p class="font-display text-sm italic text-amber-200/90">“Arise, awake, and stop not till the goal is reached.” — Swami Vivekananda</p>
+        <p>&copy; 2026 Sri Vivekananda Vidya Kendra. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <button id="backToTop" aria-label="Scroll to top" class="fixed bottom-6 right-6 z-40 w-12 h-12 rounded-full bg-gradient-maroon text-amber-200 shadow-xl flex items-center justify-center opacity-0 pointer-events-none translate-y-4 transition-all duration-300 hover:scale-110">
+    <svg class="absolute inset-0 w-12 h-12 -rotate-90 pointer-events-none" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="20" fill="none" stroke="rgba(236,192,92,0.22)" stroke-width="2.5"/><circle id="backToTopRing" cx="24" cy="24" r="20" fill="none" stroke="#ecc05c" stroke-width="2.5" stroke-linecap="round"/></svg>
+    <i class="fa-solid fa-arrow-up relative z-10"></i>
+  </button>
+  <script src="assets/js/main.js?v=20261130"></script>
+</body>
+</html>

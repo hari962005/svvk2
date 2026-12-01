@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Website Admin Portal | Sri Vivekananda Vidya Kendra</title>
+  <link rel="icon" type="image/png" href="assets/images/school-logo.png">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              maroon: '#cc0000',
+              maroonDark: '#990000',
+              maroonLight: '#e61919',
+              saffron: '#d9380b',
+              saffronLight: '#f25c2a',
+              gold: '#c8921a',
+              goldLight: '#ecc05c',
+              cream: '#fafafa',
+              sand: '#f2f2f4'
+            }
+          },
+          fontFamily: {
+            display: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            script: ['"Sacramento"', 'cursive'],
+            sanskrit: ['"Tiro Devanagari Sanskrit"', 'serif'],
+            sans: ['"Plus Jakarta Sans"', '"Mukta"', 'sans-serif'],
+            body: ['"Mukta"', 'sans-serif']
+          }
+        }
+      }
+    }
+  </script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="assets/css/custom.css?v=20261130">
+</head>
+<body class="bg-brand-cream text-stone-800 antialiased min-h-screen flex flex-col">
+
+  <!-- Top Bar -->
+  <header class="bg-gradient-maroon text-white py-4 px-4 sm:px-8 border-b-2 border-brand-gold shadow-md">
+    <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-4">
+      <div class="flex items-center gap-3">
+        <img src="assets/images/school-logo.png" alt="Logo" class="w-12 h-12 object-contain bg-white rounded-xl p-1 border border-brand-gold">
+        <div>
+          <h1 class="font-display text-2xl font-bold leading-tight">SVVK Website Admin</h1>
+          <p id="serverModeBadge" class="text-[11px] text-amber-200">Connecting...</p>
+        </div>
+      </div>
+      <div class="flex items-center gap-3">
+        <a href="index.html" class="bg-white/15 hover:bg-white/25 text-white text-xs font-bold px-4 py-2.5 rounded-xl border border-white/25 transition">
+          <i class="fa-solid fa-arrow-up-right-from-square mr-1.5"></i> View Live Website
+        </a>
+        <button id="logoutBtn" type="button" class="bg-black/30 hover:bg-black/50 text-amber-200 text-xs font-bold px-4 py-2.5 rounded-xl border border-amber-400/30 transition">
+          <i class="fa-solid fa-right-from-bracket mr-1"></i> Sign Out
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-10">
+
+    <!-- Login Gate -->
+    <section id="adminLoginGate" class="max-w-md mx-auto bg-white p-8 rounded-3xl shadow-xl border border-amber-200 space-y-5 mt-8 modal-animate">
+      <div class="text-center space-y-2">
+        <div class="w-14 h-14 rounded-2xl bg-amber-100 text-brand-maroon flex items-center justify-center text-2xl mx-auto">
+          <i class="fa-solid fa-lock"></i>
+        </div>
+        <h2 class="font-display text-3xl font-bold text-stone-900">Admin Sign In</h2>
+        <p class="text-xs text-stone-500">Sign in to edit website text, leadership, faculty, student strength, calendar &amp; fees, notices, enquiries, and photos.</p>
+      </div>
+      <form id="adminLoginForm" class="space-y-4">
+        <div>
+          <label class="block text-xs font-bold text-stone-700 mb-1.5">Admin Passcode</label>
+          <input id="adminPasscode" type="password" required placeholder="Enter passcode (default: svvk2026)" class="w-full text-sm px-4 py-3 rounded-xl border border-stone-300 focus:outline-none focus:border-brand-maroon">
+        </div>
+        <p id="loginError" class="hidden text-xs font-bold text-red-600"></p>
+        <button type="submit" class="w-full btn-shimmer bg-gradient-to-r from-brand-maroon to-brand-saffron text-white font-bold text-sm py-3.5 rounded-xl shadow-md">
+          Unlock Admin Panel
+        </button>
+      </form>
+    </section>
+
+    <!-- Admin Workspace -->
+    <section id="adminWorkspace" class="hidden space-y-8">
+
+      <!-- Tab Navigation + Global Save -->
+      <div class="bg-white p-4 rounded-2xl border border-amber-200 shadow-sm flex flex-wrap items-center justify-between gap-4">
+        <div class="flex flex-wrap items-center gap-2">
+          <button type="button" data-tab="site-panel" class="admin-tab-btn px-3.5 py-2 rounded-xl text-xs font-bold bg-brand-maroon text-white transition">
+            <i class="fa-solid fa-sliders mr-1.5"></i> Site &amp; Hero
+          </button>
+          <button type="button" data-tab="leadership-panel" class="admin-tab-btn px-3.5 py-2 rounded-xl text-xs font-bold bg-white text-stone-700 hover:bg-amber-50 border border-stone-200 transition">
+            <i class="fa-solid fa-user-tie mr-1.5"></i> Leadership
+          </button>
+          <button type="button" data-tab="students-panel" class="admin-tab-btn px-3.5 py-2 rounded-xl text-xs font-bold bg-white text-stone-700 hover:bg-amber-50 border border-stone-200 transition">
+            <i class="fa-solid fa-users mr-1.5"></i> Student Strength
+          </button>
+          <button type="button" data-tab="faculty-panel" class="admin-tab-btn px-3.5 py-2 rounded-xl text-xs font-bold bg-white text-stone-700 hover:bg-amber-50 border border-stone-200 transition">
+            <i class="fa-solid fa-chalkboard-user mr-1.5"></i> Faculty
+          </button>
+          <button type="button" data-tab="docs-panel" class="admin-tab-btn px-3.5 py-2 rounded-xl text-xs font-bold bg-white text-stone-700 hover:bg-amber-50 border border-stone-200 transition">
+            <i class="fa-solid fa-file-pdf mr-1.5"></i> Calendar &amp; Fees
+          </button>
+          <button type="button" data-tab="photos-panel" class="admin-tab-btn px-3.5 py-2 rounded-xl text-xs font-bold bg-white text-stone-700 hover:bg-amber-50 border border-stone-200 transition">
+            <i class="fa-solid fa-images mr-1.5"></i> Photos
+          </button>
+          <button type="button" data-tab="notices-panel" class="admin-tab-btn px-3.5 py-2 rounded-xl text-xs font-bold bg-white text-stone-700 hover:bg-amber-50 border border-stone-200 transition">
+            <i class="fa-solid fa-bullhorn mr-1.5"></i> Notices
+          </button>
+          <button type="button" data-tab="enquiries-panel" class="admin-tab-btn px-3.5 py-2 rounded-xl text-xs font-bold bg-white text-stone-700 hover:bg-amber-50 border border-stone-200 transition inline-flex items-center gap-1.5">
+            <i class="fa-solid fa-inbox"></i> Enquiries <span id="enquiryBadgeCount" class="hidden bg-brand-saffron text-white text-[10px] px-2 py-0.5 rounded-full">0</span>
+          </button>
+          <button type="button" data-tab="backup-panel" class="admin-tab-btn px-3.5 py-2 rounded-xl text-xs font-bold bg-white text-stone-700 hover:bg-amber-50 border border-stone-200 transition">
+            <i class="fa-solid fa-shield-halved mr-1.5"></i> Passcode
+          </button>
+        </div>
+        <button type="button" class="save-all-cms-btn btn-shimmer bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold px-5 py-2.5 rounded-xl shadow transition">
+          <i class="fa-solid fa-floppy-disk mr-1.5"></i> Save All Changes
+        </button>
+      </div>
+
+      <!-- TAB 1: Site, Contacts & Hero -->
+      <div id="site-panel" class="admin-tab-panel space-y-6">
+        <div class="bg-white p-6 sm:p-8 rounded-3xl border border-amber-200 shadow-sm space-y-5">
+          <h2 class="font-display text-2xl font-bold text-stone-900">School Info, Helplines &amp; Visiting Hours</h2>
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+            <div><label class="block text-xs font-bold text-stone-700 mb-1">School Name</label><input type="text" data-bind="site.schoolName" class="w-full text-sm px-3.5 py-2.5 rounded-xl border border-stone-300"></div>
+            <div><label class="block text-xs font-bold text-stone-700 mb-1">Sanskrit Motto</label><input type="text" data-bind="site.motto" class="w-full text-sm px-3.5 py-2.5 rounded-xl border border-stone-300"></div>
+            <div><label class="block text-xs font-bold text-stone-700 mb-1">Admission Enquiry Phone</label><input type="text" data-bind="site.admissionPhone" class="w-full text-sm px-3.5 py-2.5 rounded-xl border border-stone-300"></div>
+            <div><label class="block text-xs font-bold text-stone-700 mb-1">School Landline</label><input type="text" data-bind="site.landline" class="w-full text-sm px-3.5 py-2.5 rounded-xl border border-stone-300"></div>
+            <div><label class="block text-xs font-bold text-stone-700 mb-1">Official Email</label><input type="email" data-bind="site.email" class="w-full text-sm px-3.5 py-2.5 rounded-xl border border-stone-300"></div>
+            <div><label class="block text-xs font-bold text-stone-700 mb-1">Weekday Visiting Hours</label><input type="text" data-bind="site.visitingHoursWeekdays" class="w-full text-sm px-3.5 py-2.5 rounded-xl border border-stone-300"></div>
+            <div><label class="block text-xs font-bold text-stone-700 mb-1">Saturday Visiting Hours</label><input type="text" data-bind="site.visitingHoursSaturday" class="w-full text-sm px-3.5 py-2.5 rounded-xl border border-stone-300"></div>
+            <div class="sm:col-span-2"><label class="block text-xs font-bold text-stone-700 mb-1">Campus Address</label><textarea rows="2" data-bind="site.address" class="w-full text-sm px-3.5 py-2.5 rounded-xl border border-stone-300"></textarea></div>
+            <div class="sm:col-span-2"><label class="block text-xs font-bold text-stone-700 mb-1">Google Maps Exact Location &amp; Share Link</label><input type="url" data-bind="site.mapShareUrl" placeholder="https://maps.app.goo.gl/..." class="w-full text-sm font-mono px-3.5 py-2.5 rounded-xl border border-stone-300"></div>
+            <div><label class="block text-xs font-bold text-stone-700 mb-1">Map Embed URL (Optional)</label><input type="url" data-bind="site.mapEmbedUrl" placeholder="https://maps.google.com/maps?q=..." class="w-full text-xs font-mono px-3.5 py-2.5 rounded-xl border border-stone-300"></div>
+            <div class="sm:col-span-3"><label class="block text-xs font-bold text-stone-700 mb-1">Top Announcement Ticker Text</label><input type="text" data-bind="site.tickerText" class="w-full text-sm px-3.5 py-2.5 rounded-xl border border-stone-300"></div>
+          </div>
+        </div>
+
+        <div class="bg-white p-6 sm:p-8 rounded-3xl border border-amber-200 shadow-sm space-y-5">
+          <h2 class="font-display text-2xl font-bold text-stone-900">Homepage Hero &amp; Statistics</h2>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+            <div><label class="block text-xs font-bold text-stone-700 mb-1">Hero Eyebrow Tag</label><input type="text" data-bind="hero.eyebrow" class="w-full text-sm px-3.5 py-2.5 rounded-xl border border-stone-300"></div>
+            <div><label class="block text-xs font-bold text-stone-700 mb-1">Hero Primary Button Label</label><input type="text" data-bind="hero.ctaPrimary" class="w-full text-sm px-3.5 py-2.5 rounded-xl border border-stone-300"></div>
+            <div class="sm:col-span-2"><label class="block text-xs font-bold text-stone-700 mb-1">Hero Main Headline</label><input type="text" data-bind="hero.headline" class="w-full text-sm px-3.5 py-2.5 rounded-xl border border-stone-300"></div>
+            <div class="sm:col-span-2"><label class="block text-xs font-bold text-stone-700 mb-1">Hero Subtitle Paragraph</label><textarea rows="3" data-bind="hero.subtitle" class="w-full text-sm px-3.5 py-2.5 rounded-xl border border-stone-300"></textarea></div>
+          </div>
+          <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 pt-2">
+            <div><label class="block text-xs font-bold text-stone-700 mb-1">Students Count</label><input type="text" data-bind="stats.students" class="w-full text-sm px-3.5 py-2.5 rounded-xl border border-stone-300"></div>
+            <div><label class="block text-xs font-bold text-stone-700 mb-1">Pass Rate %</label><input type="text" data-bind="stats.passRate" class="w-full text-sm px-3.5 py-2.5 rounded-xl border border-stone-300"></div>
+            <div><label class="block text-xs font-bold text-stone-700 mb-1">Faculty Count</label><input type="text" data-bind="stats.faculty" class="w-full text-sm px-3.5 py-2.5 rounded-xl border border-stone-300"></div>
+            <div><label class="block text-xs font-bold text-stone-700 mb-1">Founded Year</label><input type="text" data-bind="stats.founded" class="w-full text-sm px-3.5 py-2.5 rounded-xl border border-stone-300"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- TAB 2: Leadership & Principal -->
+      <div id="leadership-panel" class="admin-tab-panel hidden space-y-6">
+        <div class="bg-white p-6 sm:p-8 rounded-3xl border border-amber-200 shadow-sm space-y-6">
+          <div class="flex flex-wrap items-center justify-between gap-3">
+            <div>
+              <h2 class="font-display text-2xl font-bold text-stone-900">Edit Leadership Messages &amp; Portraits</h2>
+              <p class="text-xs text-stone-500">Add, edit, reorder, or delete leadership messages shown on Home and About pages.</p>
+            </div>
+            <div class="flex flex-wrap items-center gap-2">
+              <button id="addLeaderBtn" type="button" class="bg-brand-saffron hover:bg-brand-saffronLight text-white text-xs font-bold px-4 py-2 rounded-xl shadow">
+                <i class="fa-solid fa-plus mr-1"></i> Add Leadership Member
+              </button>
+              <button type="button" class="save-all-cms-btn bg-emerald-600 text-white text-xs font-bold px-4 py-2 rounded-xl">Save Changes</button>
+            </div>
+          </div>
+          <div id="leadershipEditorList" class="space-y-6"></div>
+        </div>
+      </div>
+
+      <!-- TAB 3: Student Strength (NEP 5+3+3+4 Stages) -->
+      <div id="students-panel" class="admin-tab-panel hidden space-y-6">
+        <div class="bg-white p-6 sm:p-8 rounded-3xl border border-amber-200 shadow-sm space-y-6">
+          <div class="flex flex-wrap items-center justify-between gap-3">
+            <div>
+              <h2 class="font-display text-2xl font-bold text-stone-900">Student Strength Manager (NEP Stages)</h2>
+              <p class="text-xs text-stone-500">Edit class-wise student counts across Foundational, Preparatory, Middle &amp; Secondary stages. Totals sync automatically.</p>
+            </div>
+            <div class="flex items-center gap-3">
+              <span class="bg-amber-100 text-brand-maroon text-xs font-extrabold px-4 py-2 rounded-xl border border-amber-300">Grand Total: <strong id="adminStudentGrandTotal">588</strong></span>
+              <button type="button" class="save-all-cms-btn bg-emerald-600 text-white text-xs font-bold px-4 py-2 rounded-xl">Save Changes</button>
+            </div>
+          </div>
+          <div id="studentsEditorList" class="space-y-6"></div>
+        </div>
+      </div>
+
+      <!-- TAB 4: Faculty Directory -->
+      <div id="faculty-panel" class="admin-tab-panel hidden space-y-6">
+        <div class="bg-white p-6 sm:p-8 rounded-3xl border border-amber-200 shadow-sm space-y-6">
+          <div class="flex flex-wrap items-center justify-between gap-3">
+            <div>
+              <h2 class="font-display text-2xl font-bold text-stone-900">Faculty Directory Manager (<span id="adminFacultyCount">36</span>)</h2>
+              <p class="text-xs text-stone-500">Add new faculty members, update qualifications/roles/photos, reorder, or delete entries.</p>
+            </div>
+            <button type="button" class="save-all-cms-btn bg-emerald-600 text-white text-xs font-bold px-4 py-2 rounded-xl">Save Changes</button>
+          </div>
+
+          <!-- Add New Faculty Form -->
+          <form id="addFacultyForm" class="p-5 rounded-2xl bg-brand-cream border border-amber-200 space-y-4">
+            <h3 class="text-sm font-extrabold text-brand-maroon"><i class="fa-solid fa-user-plus mr-1.5"></i> Add New Faculty Member</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-3">
+              <input id="facNewName" type="text" required placeholder="Full Name *" class="text-xs px-3 py-2.5 rounded-xl border border-stone-300 bg-white">
+              <select id="facNewCategory" class="text-xs px-3 py-2.5 rounded-xl border border-stone-300 bg-white">
+                <option value="admin">Leadership (Admin)</option>
+                <option value="tgt">TGT (Secondary)</option>
+                <option value="prt" selected>PRT (Primary)</option>
+                <option value="ntt">NTT (Bal Vatika)</option>
+                <option value="special">Specialist</option>
+              </select>
+              <input id="facNewBadge" type="text" placeholder="Badge (e.g. TGT, PRT)" class="text-xs px-3 py-2.5 rounded-xl border border-stone-300 bg-white">
+              <input id="facNewRole" type="text" placeholder="Designation (e.g. Primary Teacher)" class="text-xs px-3 py-2.5 rounded-xl border border-stone-300 bg-white">
+              <input id="facNewQual" type="text" placeholder="Qualification (e.g. M.Sc, B.Ed)" class="text-xs px-3 py-2.5 rounded-xl border border-stone-300 bg-white">
+            </div>
+            <div class="flex flex-wrap items-center justify-between gap-3">
+              <input id="facNewPhoto" type="file" accept="image/*" class="text-xs bg-white p-2 rounded-xl border border-stone-300">
+              <button type="submit" class="bg-brand-saffron hover:bg-brand-saffronLight text-white text-xs font-bold px-5 py-2.5 rounded-xl shadow"><i class="fa-solid fa-plus mr-1"></i> Add Faculty</button>
+            </div>
+          </form>
+
+          <div class="flex items-center justify-between gap-3">
+            <input id="adminFacultySearch" type="text" placeholder="Filter faculty by name, role, or qualification..." class="text-xs px-4 py-2.5 rounded-xl border border-stone-300 w-full sm:w-80">
+          </div>
+          <div id="facultyEditorList" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
+        </div>
+      </div>
+
+      <!-- TAB 5: Academic Calendar & Fee Structure -->
+      <div id="docs-panel" class="admin-tab-panel hidden space-y-6">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <!-- Academic Calendar -->
+          <div class="bg-white p-6 sm:p-8 rounded-3xl border border-amber-200 shadow-sm space-y-4">
+            <div class="flex items-center justify-between gap-2">
+              <h2 class="font-display text-2xl font-bold text-stone-900"><i class="fa-solid fa-calendar-days text-brand-saffron mr-2"></i>Academic Calendar</h2>
+              <a id="previewCalendarLink" href="#" target="_blank" class="text-xs font-bold text-brand-maroon hover:underline"><i class="fa-solid fa-arrow-up-right-from-square mr-1"></i>Open File</a>
+            </div>
+            <div class="space-y-3">
+              <div><label class="block text-xs font-bold text-stone-700 mb-1">Display Title</label><input type="text" data-bind="documents.academicCalendar.title" class="w-full text-sm px-3.5 py-2.5 rounded-xl border border-stone-300"></div>
+              <div><label class="block text-xs font-bold text-stone-700 mb-1">Academic Session Year</label><input type="text" data-bind="documents.academicCalendar.year" class="w-full text-sm px-3.5 py-2.5 rounded-xl border border-stone-300"></div>
+              <div><label class="block text-xs font-bold text-stone-700 mb-1">Current PDF / File URL</label><input id="calendarUrlInput" type="text" data-bind="documents.academicCalendar.pdfUrl" class="w-full text-xs font-mono px-3.5 py-2.5 rounded-xl border border-stone-300"></div>
+              <div><label class="block text-xs font-bold text-stone-700 mb-1">Summary Notes</label><textarea rows="2" data-bind="documents.academicCalendar.notes" class="w-full text-xs px-3.5 py-2.5 rounded-xl border border-stone-300"></textarea></div>
+            </div>
+            <form id="uploadCalendarForm" class="p-4 rounded-2xl bg-brand-cream border border-amber-200 space-y-3">
+              <label class="block text-xs font-bold text-stone-700">Upload New Academic Calendar (PDF or Image)</label>
+              <input id="calendarFileInput" type="file" accept=".pdf,image/*" required class="w-full text-xs bg-white p-2 rounded-xl border border-stone-300">
+              <button type="submit" class="w-full bg-brand-maroon hover:bg-brand-maroonDark text-white text-xs font-bold py-2.5 rounded-xl shadow"><i class="fa-solid fa-cloud-arrow-up mr-1.5"></i> Upload &amp; Update Calendar</button>
+            </form>
+          </div>
+
+          <!-- Fee Structure -->
+          <div class="bg-white p-6 sm:p-8 rounded-3xl border border-amber-200 shadow-sm space-y-4">
+            <div class="flex items-center justify-between gap-2">
+              <h2 class="font-display text-2xl font-bold text-stone-900"><i class="fa-solid fa-file-invoice-dollar text-brand-gold mr-2"></i>Fee Structure</h2>
+              <a id="previewFeeLink" href="#" target="_blank" class="text-xs font-bold text-brand-maroon hover:underline"><i class="fa-solid fa-arrow-up-right-from-square mr-1"></i>Open File</a>
+            </div>
+            <div class="space-y-3">
+              <div><label class="block text-xs font-bold text-stone-700 mb-1">Display Title</label><input type="text" data-bind="documents.feeStructure.title" class="w-full text-sm px-3.5 py-2.5 rounded-xl border border-stone-300"></div>
+              <div><label class="block text-xs font-bold text-stone-700 mb-1">Academic Session Year</label><input type="text" data-bind="documents.feeStructure.year" class="w-full text-sm px-3.5 py-2.5 rounded-xl border border-stone-300"></div>
+              <div><label class="block text-xs font-bold text-stone-700 mb-1">Current PDF / File URL</label><input id="feeUrlInput" type="text" data-bind="documents.feeStructure.pdfUrl" class="w-full text-xs font-mono px-3.5 py-2.5 rounded-xl border border-stone-300"></div>
+              <div><label class="block text-xs font-bold text-stone-700 mb-1">Summary Notes</label><textarea rows="2" data-bind="documents.feeStructure.notes" class="w-full text-xs px-3.5 py-2.5 rounded-xl border border-stone-300"></textarea></div>
+            </div>
+            <form id="uploadFeeForm" class="p-4 rounded-2xl bg-brand-cream border border-amber-200 space-y-3">
+              <label class="block text-xs font-bold text-stone-700">Upload New Fee Structure (PDF or Image)</label>
+              <input id="feeFileInput" type="file" accept=".pdf,image/*" required class="w-full text-xs bg-white p-2 rounded-xl border border-stone-300">
+              <button type="submit" class="w-full bg-brand-saffron hover:bg-brand-saffronLight text-white text-xs font-bold py-2.5 rounded-xl shadow"><i class="fa-solid fa-cloud-arrow-up mr-1.5"></i> Upload &amp; Update Fee Structure</button>
+            </form>
+          </div>
+        </div>
+      </div>
+
+      <!-- TAB 6: Upload & Delete Photos -->
+      <div id="photos-panel" class="admin-tab-panel hidden space-y-8">
+        <!-- Upload Background Slideshow Photo -->
+        <div class="bg-white p-6 sm:p-8 rounded-3xl border border-amber-200 shadow-sm space-y-5">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <h2 class="font-display text-2xl font-bold text-stone-900">Background Photo Slideshow Manager</h2>
+            <span class="text-xs text-stone-500 font-medium">Choose an image (max 12 MB)</span>
+          </div>
+          <form id="uploadBgForm" class="p-5 rounded-2xl bg-brand-cream border-2 border-dashed border-amber-300 grid grid-cols-1 md:grid-cols-3 gap-4 items-end">
+            <div>
+              <label class="block text-xs font-bold text-stone-700 mb-1">Select Photo</label>
+              <input id="bgFileInput" type="file" accept="image/*" required class="w-full text-xs bg-white p-2 rounded-xl border border-stone-300">
+            </div>
+            <div>
+              <label class="block text-xs font-bold text-stone-700 mb-1">Caption / Title</label>
+              <input id="bgTitleInput" type="text" required placeholder="e.g. Science Fair Campus Moment" class="w-full text-sm px-3.5 py-2.5 rounded-xl border border-stone-300 bg-white">
+            </div>
+            <button type="submit" class="bg-brand-maroon hover:bg-brand-maroonDark text-white text-xs font-bold px-5 py-3 rounded-xl shadow">
+              <i class="fa-solid fa-cloud-arrow-up mr-1.5"></i> Add to Background Slideshow
+            </button>
+          </form>
+          <div id="bgSlidesEditorList" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4"></div>
+        </div>
+
+        <!-- Upload Activity / Gallery Photo -->
+        <div class="bg-white p-6 sm:p-8 rounded-3xl border border-amber-200 shadow-sm space-y-5">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <h2 class="font-display text-2xl font-bold text-stone-900">Gallery &amp; Campus Activities Photos</h2>
+            <span class="text-xs text-stone-500 font-medium">Top 8 photos also appear in Homepage Spotlight</span>
+          </div>
+          <form id="uploadGalleryForm" class="p-5 rounded-2xl bg-brand-cream border-2 border-dashed border-amber-300 space-y-4">
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+              <div><label class="block text-xs font-bold text-stone-700 mb-1">Photo File</label><input id="galFileInput" type="file" accept="image/*" required class="w-full text-xs bg-white p-2 rounded-xl border border-stone-300"></div>
+              <div><label class="block text-xs font-bold text-stone-700 mb-1">Activity Title</label><input id="galTitleInput" type="text" required placeholder="e.g. Science Exhibition" class="w-full text-sm px-3.5 py-2 rounded-xl border border-stone-300 bg-white"></div>
+              <div><label class="block text-xs font-bold text-stone-700 mb-1">Badge Tag</label><input id="galTagInput" type="text" placeholder="e.g. Science Lab" class="w-full text-sm px-3.5 py-2 rounded-xl border border-stone-300 bg-white"></div>
+              <div>
+                <label class="block text-xs font-bold text-stone-700 mb-1">Category</label>
+                <select id="galCategoryInput" class="w-full text-sm px-3.5 py-2 rounded-xl border border-stone-300 bg-white">
+                  <option value="civic">Leadership &amp; Assemblies</option>
+                  <option value="patriotic">Patriotic &amp; Sports</option>
+                  <option value="environment">Eco &amp; Wellness</option>
+                  <option value="academic">Results &amp; Arts</option>
+                </select>
+              </div>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4 items-center">
+              <div class="md:col-span-2"><input id="galDescInput" type="text" placeholder="Short description of this activity..." class="w-full text-sm px-3.5 py-2.5 rounded-xl border border-stone-300 bg-white"></div>
+              <div class="flex items-center justify-between gap-3">
+                <label class="inline-flex items-center gap-2 text-xs font-bold text-stone-700 cursor-pointer"><input id="galAlsoBg" type="checkbox" class="rounded"> Also Background Slideshow</label>
+                <button type="submit" class="bg-brand-saffron hover:bg-brand-saffronLight text-white text-xs font-bold px-5 py-2.5 rounded-xl shadow shrink-0"><i class="fa-solid fa-plus mr-1"></i> Upload Photo</button>
+              </div>
+            </div>
+          </form>
+          <div id="galleryEditorList" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5"></div>
+        </div>
+      </div>
+
+      <!-- TAB 7: Notices & Events -->
+      <div id="notices-panel" class="admin-tab-panel hidden bg-white p-6 sm:p-8 rounded-3xl border border-amber-200 shadow-sm space-y-5">
+        <div class="flex flex-wrap items-center justify-between gap-3">
+          <h2 class="font-display text-2xl font-bold text-stone-900">Manage Notices &amp; Circulars</h2>
+          <button id="addNoticeBtn" type="button" class="bg-brand-saffron text-white text-xs font-bold px-4 py-2 rounded-xl shadow"><i class="fa-solid fa-plus mr-1"></i> Add New Notice</button>
+        </div>
+        <div id="noticesEditorList" class="space-y-4"></div>
+      </div>
+
+      <!-- TAB 8: Admission Enquiries Inbox -->
+      <div id="enquiries-panel" class="admin-tab-panel hidden bg-white p-6 sm:p-8 rounded-3xl border border-amber-200 shadow-sm space-y-6">
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
+          <div>
+            <h2 class="font-display text-2xl font-bold text-stone-900">Admission Enquiries Inbox</h2>
+            <p class="text-xs text-stone-500">Live submissions from Homepage and Contact admission enquiry forms.</p>
+          </div>
+          <div class="flex flex-wrap items-center gap-2">
+            <button id="refreshEnquiriesBtn" type="button" class="bg-amber-50 hover:bg-amber-100 text-brand-maroon border border-amber-200 text-xs font-bold px-4 py-2 rounded-xl"><i class="fa-solid fa-rotate mr-1.5"></i> Refresh</button>
+            <button id="exportEnquiriesCsvBtn" type="button" class="bg-brand-maroon hover:bg-brand-maroonDark text-white text-xs font-bold px-4 py-2 rounded-xl"><i class="fa-solid fa-file-csv mr-1.5"></i> Export CSV</button>
+          </div>
+        </div>
+
+        <div class="flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-3 pb-2 border-b border-stone-200">
+          <div class="flex flex-wrap gap-2">
+            <button type="button" data-enq-filter="all" class="enq-filter-btn px-3 py-1.5 rounded-full text-xs font-bold bg-brand-maroon text-white">All</button>
+            <button type="button" data-enq-filter="new" class="enq-filter-btn px-3 py-1.5 rounded-full text-xs font-bold bg-stone-100 text-stone-700">New</button>
+            <button type="button" data-enq-filter="contacted" class="enq-filter-btn px-3 py-1.5 rounded-full text-xs font-bold bg-stone-100 text-stone-700">Contacted</button>
+            <button type="button" data-enq-filter="scheduled" class="enq-filter-btn px-3 py-1.5 rounded-full text-xs font-bold bg-stone-100 text-stone-700">Visit Scheduled</button>
+            <button type="button" data-enq-filter="admitted" class="enq-filter-btn px-3 py-1.5 rounded-full text-xs font-bold bg-stone-100 text-stone-700">Admitted</button>
+          </div>
+          <input id="enquirySearchInput" type="text" placeholder="Search parent, child, phone or ref..." class="text-xs px-3.5 py-2 rounded-xl border border-stone-300 w-full sm:w-64">
+        </div>
+
+        <div id="enquiriesList" class="space-y-4"></div>
+      </div>
+
+      <!-- TAB 9: Security & Passcode (No Export/Import JSON) -->
+      <div id="backup-panel" class="admin-tab-panel hidden max-w-xl">
+        <div class="bg-white p-6 sm:p-8 rounded-3xl border border-amber-200 shadow-sm space-y-4">
+          <h2 class="font-display text-2xl font-bold text-stone-900">Update Admin Passcode</h2>
+          <p class="text-xs text-stone-500">Change the administrator passcode used to unlock this portal.</p>
+          <form id="changePasscodeForm" class="space-y-3">
+            <input id="newPasscodeInput" type="password" required minlength="4" placeholder="New passcode (min 4 characters)" class="w-full text-sm px-4 py-2.5 rounded-xl border border-stone-300">
+            <button type="submit" class="bg-stone-900 hover:bg-black text-amber-300 text-xs font-bold px-5 py-2.5 rounded-xl">Update Passcode</button>
+          </form>
+        </div>
+      </div>
+
+    </section>
+  </main>
+
+  <div id="adminToast" class="hidden"></div>
+
+  <script src="assets/js/admin.js?v=20261130"></script>
+</body>
+</html>

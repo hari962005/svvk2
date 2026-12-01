@@ -1,0 +1,878 @@
+{
+  "site": {
+    "schoolName": "Sri Vivekananda Vidya Kendra",
+    "motto": "॥ विद्या ददाति विनयम् ॥",
+    "affiliationNo": "830680",
+    "schoolCode": "45776",
+    "admissionPhone": "8050209870",
+    "landline": "08027931778",
+    "email": "svvkcbse@gmail.com",
+    "principalEmail": "principal@vivekedu.org",
+    "address": "Affiliated to CBSE, New Delhi\nSri Rama Krishna Road, Sir M.V. Extension, Hoskote",
+    "mapShareUrl": "https://maps.app.goo.gl/kk7MsKMNNrvvaXso6",
+    "mapEmbedUrl": "https://maps.google.com/maps?q=Sri+Vivekananda+Vidya+Kendra,+Sri+Ramakrishna+Road,+Sir+M+Visvesvaraya+Extension,+Hoskote+562114&t=&z=16&ie=UTF8&iwloc=B&output=embed",
+    "visitingHoursWeekdays": "Monday to Friday: 9:00 AM – 4:00 PM",
+    "visitingHoursSaturday": "Saturday: 9:00 AM – 1:30 PM",
+    "tickerText": "Admissions open for Bal Vatika to Class 10 · 100% CBSE Results for 7 Consecutive Years · Admission Enquiry: 8050209870 · Landline: 08027931778"
+  },
+  "hero": {
+    "eyebrow": "CBSE Affiliated · Affiliation No. 830680",
+    "headline": "Learn with Purpose. Grow with Values.",
+    "subtitle": "Welcome to Sri Vivekananda Vidya Kendra, Hoskote. Inspired by the timeless teachings of Swami Vivekananda, we nurture academic excellence, ethical character, creative curiosity, and physical vitality from Bal Vatika to Class 10.",
+    "ctaPrimary": "Apply for Admissions 2027–28",
+    "featuredImage": "assets/images/hero-students-circle.jpg"
+  },
+  "stats": {
+    "students": "572",
+    "passRate": "100",
+    "faculty": "36",
+    "founded": "1985"
+  },
+  "leadership": [
+    {
+      "id": "secretary",
+      "badge": "Message from the Management",
+      "heading": "From the Secretary’s Desk",
+      "name": "S. Nagaraja Guptha",
+      "role": "Secretary, Swamy Vivekananda Vidya Kendra Trust",
+      "email": "",
+      "photo": "assets/images/secretary.jpg",
+      "message": "It is very difficult to establish and run an educational institution which would provide value-based education. The school is established with a vision and pledge to provide value-based education, catering to the needs of villages on and around Hoskote. The main focus is the all-round development of the child. I am optimistic that the vision and thoughts of Swamy Vivekananda will be transmitted to the students and inspire many more institutions, with the humble aspiration that the school will reach Himalayan heights.",
+      "quote": "Arise, awake, and stop not till the goal is reached.",
+      "quoteAuthor": "Swami Vivekananda"
+    },
+    {
+      "id": "treasurer",
+      "badge": "Trust & Stewardship",
+      "heading": "Message from the Treasurer",
+      "name": "Treasurer",
+      "role": "Swamy Vivekananda Vidya Kendra Trust, Hoskote",
+      "email": "",
+      "photo": "assets/images/treasurer.jpg",
+      "message": "It gives me immense pleasure and pride to be associated with Swamy Vivekananda Vidya Kendra, Hoskote, serving as its Treasurer.\n\nOur founder Secretary Sri Nagaraj Gupta S. has started this institution in year 1983 with a glorious legacy of 43 years, our institution has grown into one of the reputed and well-recognised educational institutions in Hoskote, our institution takes pride in empowering over 2,200 young minds, with the dedicated support of more than 180 teaching and non-teaching staff members.\n\nOur institution is not merely a centre of academic learning; it is a sacred place dedicated to shaping young minds, building strong character, instilling moral values and inspiring students to become responsible citizens of our nation. Guided by the noble ideals and teachings of Swami Vivekananda, we strive to provide quality education while ensuring the holistic development of every child.\n\nAs Treasurer, I consider it my responsibility and privilege to contribute towards the institution’s growth through financial discipline, transparency, accountability and effective utilisation of resources. I firmly believe that sound financial management, coupled with collective commitment and dedication, are essential for the sustainable development of any educational institution.\n\nI sincerely appreciate the vision and dedication of our management, the tireless efforts of our principal, the commitment of our teachers and staff, and the continued trust and support of parents, donors and well-wishers.\n\nTogether, let us continue this wonderful journey of excellence, carrying forward our glorious 43-year legacy and striving towards greater achievements in the years to come.",
+      "quote": "EDUCATION is the manifestation OF PERFECTION already within every individual.",
+      "quoteAuthor": "Swami Vivekananda"
+    },
+    {
+      "id": "principal",
+      "badge": "Message from the Principal",
+      "heading": "Principal’s Note",
+      "name": "Smt. Jalajakshi K.",
+      "role": "Principal, Swamy Vivekananda Vidya Kendra",
+      "email": "",
+      "photo": "assets/images/principal-jalajakshi.jpg",
+      "message": "At Swamy Vivekananda Vidya Kendra, education goes far beyond textbooks—it is a sacred journey of awakening character, curiosity, and compassion in every child. Building on our 43-year heritage founded by Sri Nagaraj Gupta S. and guided by the noble ideals of Swami Vivekananda, our dedicated faculty works closely with parents to nurture disciplined minds, moral courage, and joyful learning. With strong academic focus and holistic activities, we prepare our students not just for examinations, but for purposeful citizenship and lifelong excellence.",
+      "quote": "",
+      "quoteAuthor": ""
+    },
+    {
+      "id": "headmistress",
+      "badge": "CBSE Academic Leadership",
+      "heading": "From the Headmistress’s Desk",
+      "name": "Tejigoudar Ashwini Marigoudar",
+      "role": "Principal (CBSE Wing) · M.Sc B.Ed · 14 Years Experience",
+      "email": "principal@vivekedu.org",
+      "photo": "assets/images/uploads/1796036866-principal.jpg",
+      "message": "At Sri Vivekananda Vidya Kendra, we believe true education is the harmonious development of intellect, character, and compassion. Inspired by the timeless teachings of Swami Vivekananda and built upon the 43-year legacy established by our Founder Secretary Sri Nagaraj Gupta S., our dedicated faculty works each day to awaken the innate potential within every student from Bal Vatika to Class 10. With the steadfast support of our Management and Treasurer, and the active partnership of parents, we combine disciplined academic guidance—proudly reflected in seven consecutive years of 100% CBSE Class 10 board results—with moral values, co-curricular exploration, and personal care so that every child grows into a confident, principled, and responsible citizen.",
+      "quote": "",
+      "quoteAuthor": ""
+    }
+  ],
+  "notices": [
+    {
+      "id": "notice-admissions",
+      "badge": "Official Notice",
+      "date": "Academic Session 2027–2028",
+      "title": "Admissions Open for Academic Year 2027–2028",
+      "body": "Admission enquiries are invited for Bal Vatika (Pre-KG, LKG, UKG) and Classes 1 to 10 for the upcoming academic year. Parents can contact the school office on 8050209870 or 08027931778, or submit an online enquiry form to schedule a campus interaction.",
+      "actionLabel": "Submit Online Enquiry",
+      "actionUrl": "index.html#admission"
+    },
+    {
+      "id": "notice-results",
+      "badge": "Academic Achievement",
+      "date": "2025–26 CBSE Results",
+      "title": "Seventh Consecutive Year of 100% CBSE Board Exam Pass Rate",
+      "body": "All 30 Class 10 candidates passed with distinction and first class across science, mathematics, and language subjects.",
+      "actionLabel": "View Result Details",
+      "actionUrl": "disclosure.html#results"
+    },
+    {
+      "id": "notice-calendar",
+      "badge": "Academic Schedule",
+      "date": "2026–2027",
+      "title": "Annual Academic Calendar & Examination Dates Released",
+      "body": "Download the complete term schedule, holiday lists, and assessment milestones for the school year.",
+      "actionLabel": "Download Academic Calendar PDF",
+      "actionUrl": "https://vivekedu.org/documents/Academic-calender-2026-27.pdf"
+    }
+  ],
+  "backgroundSlides": [
+    {
+      "id": "bg-campus-banner",
+      "src": "assets/images/school-banner.jpg",
+      "title": "Sri Vivekananda Vidya Kendra Campus, Hoskote"
+    },
+    {
+      "id": "bg-campus-gate",
+      "src": "assets/images/campus/photo-07.jpg",
+      "title": "SVVK Main Entrance & 100% Board Results"
+    },
+    {
+      "id": "bg-1796110774906",
+      "src": "assets/images/uploads/1796110774-Gemini_Generated_Image_ezz52kezz52kezz5.png",
+      "title": "Head Boy Leading the Ceremonial School Parade"
+    },
+    {
+      "id": "bg-1796110333833",
+      "src": "assets/images/uploads/1796110333-IMG_0594.jpg",
+      "title": "Student Kabaddi Match on Campus Grounds"
+    },
+    {
+      "id": "bg-mallakhamb",
+      "src": "assets/images/campus/photo-01.jpg",
+      "title": "Mallakhamb & Acrobatic Pyramid Display"
+    },
+    {
+      "id": "bg-1796110481375",
+      "src": "assets/images/uploads/1796110481-Gemini_Generated_Image_uy1526uy1526uy15.png",
+      "title": "Computer Science Lab & Smart Instruction"
+    },
+    {
+      "id": "bg-classroom",
+      "src": "assets/images/campus/photo-05.jpg",
+      "title": "Interactive Classroom Learning Session"
+    },
+    {
+      "id": "bg-patriotic",
+      "src": "assets/images/campus/photo-03.jpg",
+      "title": "Patriotic Stage Tableau & Bharata Mata Tribute"
+    },
+    {
+      "id": "bg-school-bus",
+      "src": "assets/images/campus/photo-18.jpg",
+      "title": "SVVK School Bus Fleet & Transport Team"
+    }
+  ],
+  "galleryPhotos": [
+    {
+      "id": "gal-head-boy-parade",
+      "src": "assets/images/campus/photo-12.jpg",
+      "title": "Head Boy Leading the Ceremonial School Parade",
+      "description": "The School Head Boy holding the tricolour ceremonial baton at the head of the school marching band contingent.",
+      "category": "patriotic",
+      "tag": "Parade & Leadership"
+    },
+    {
+      "id": "gal-mallakhamb",
+      "src": "assets/images/campus/photo-01.jpg",
+      "title": "Mallakhamb & Acrobatic Pyramid Display",
+      "description": "Students demonstrating extraordinary balance, strength, and synchronized Mallakhamb formations on the Pathi Kala Mantapa stage.",
+      "category": "environment",
+      "tag": "Athletics & Yoga"
+    },
+    {
+      "id": "gal-classroom-interactive",
+      "src": "assets/images/campus/photo-05.jpg",
+      "title": "Interactive Classroom Learning Session",
+      "description": "Students actively participating in reading and classroom discussions in well-lit, ventilated classrooms.",
+      "category": "academic",
+      "tag": "Academics"
+    },
+    {
+      "id": "gal-1796111153473",
+      "src": "assets/images/uploads/1796111153-Gemini_Generated_Image_uy1526uy1526uy15.png",
+      "title": "Computer Science Lab & Smart Instruction",
+      "description": "Hands-on IT and programming practicals guided by faculty with overhead digital projection.",
+      "category": "academic",
+      "tag": "Digital Learning"
+    },
+    {
+      "id": "gal-1796111335620",
+      "src": "assets/images/uploads/1796111335-IMG_0594.jpg",
+      "title": "Student Kabaddi Match on Campus Grounds",
+      "description": "Students building teamwork, agility, and sportsmanship during outdoor kabaddi sessions.",
+      "category": "patriotic",
+      "tag": "Sports & Games"
+    },
+    {
+      "id": "gal-campus-entrance",
+      "src": "assets/images/campus/photo-07.jpg",
+      "title": "SVVK Main Entrance & Board Results Showcase",
+      "description": "Tree-lined welcome archway at Sri Vivekananda Vidya Kendra, Hoskote showcasing 100% CBSE Class 10 results.",
+      "category": "civic",
+      "tag": "Campus & Results"
+    },
+    {
+      "id": "gal-patriotic-tableau",
+      "src": "assets/images/campus/photo-03.jpg",
+      "title": "Patriotic Stage Tableau & Bharata Mata Tribute",
+      "description": "Students in national and cultural attire honouring India's brave armed forces at Pathi Kala Mantapa.",
+      "category": "patriotic",
+      "tag": "National Days"
+    },
+    {
+      "id": "gal-annual-day-group",
+      "src": "assets/images/campus/photo-02.jpg",
+      "title": "Annual Cultural Day Performers & Faculty",
+      "description": "Performing students, faculty members, and management dignitaries assembled on stage during cultural celebrations.",
+      "category": "academic",
+      "tag": "Cultural Arts"
+    },
+    {
+      "id": "gal-kannada-rajyotsava",
+      "src": "assets/images/campus/photo-06.jpg",
+      "title": "Kannada Rajyotsava Celebration & Courtyard Assembly",
+      "description": "Trust management, teachers, and students celebrating Kannada Rajyotsava under the Pathi Kala Mantapa courtyard.",
+      "category": "civic",
+      "tag": "Cultural Heritage"
+    },
+    {
+      "id": "gal-vivek-utsav",
+      "src": "assets/images/campus/photo-08.jpg",
+      "title": "Vivek Utsav Annual Day Faculty & Management",
+      "description": "Teachers and trustees lighting the ceremonial lamp on stage for the annual Vivek Utsav celebration.",
+      "category": "civic",
+      "tag": "Vivek Utsav"
+    },
+    {
+      "id": "gal-morning-prayer-hall",
+      "src": "assets/images/campus/photo-09.jpg",
+      "title": "Morning Prayer & Collective Meditation",
+      "description": "Students beginning the school day with peaceful collective prayers and mindful meditation.",
+      "category": "environment",
+      "tag": "Values & Wellness"
+    },
+    {
+      "id": "gal-prayer-hall-pledge",
+      "src": "assets/images/campus/photo-11.jpg",
+      "title": "Daily School Pledge & Assembly Gathering",
+      "description": "Primary and high school learners gathered together for morning invocations and announcements.",
+      "category": "civic",
+      "tag": "Morning Pledge"
+    },
+    {
+      "id": "gal-courtyard-assembly",
+      "src": "assets/images/campus/photo-13.jpg",
+      "title": "Grand Courtyard Assembly at Pathi Kala Mantapa",
+      "description": "Full school congregation seated across the spacious covered courtyard under the leadership of faculty and trustees.",
+      "category": "civic",
+      "tag": "Campus Assembly"
+    },
+    {
+      "id": "gal-classroom-focus",
+      "src": "assets/images/campus/photo-15.jpg",
+      "title": "Attentive Classroom Lecture & Learning",
+      "description": "Students engaging closely with subject lessons in a bright classroom environment.",
+      "category": "academic",
+      "tag": "Classroom Focus"
+    },
+    {
+      "id": "gal-primary-math-class",
+      "src": "assets/images/campus/photo-16.jpg",
+      "title": "Primary Mathematics Chalkboard Teaching",
+      "description": "Primary educator guiding young learners through foundational mathematics step by step.",
+      "category": "academic",
+      "tag": "Primary Wing"
+    },
+    {
+      "id": "gal-school-bus-fleet",
+      "src": "assets/images/campus/photo-18.jpg",
+      "title": "SVVK School Bus Fleet & Transport Team",
+      "description": "Experienced school transport drivers, attendants, and yellow buses serving Hoskote and nearby villages.",
+      "category": "civic",
+      "tag": "Safe Transport"
+    },
+    {
+      "id": "gal-management-faculty-stage",
+      "src": "assets/images/campus/photo-22.jpg",
+      "title": "SVVK Trust Management & Faculty Portrait",
+      "description": "Dedicated faculty members and governing trust leaders on the Pathi Kala Mantapa stage.",
+      "category": "civic",
+      "tag": "Leadership & Faculty"
+    },
+    {
+      "id": "gal-band",
+      "src": "assets/images/hgal6.jpg",
+      "title": "Ceremonial Marching Band",
+      "description": "Student band team in ceremonial berets and sashes leading national celebrations and sports meets.",
+      "category": "patriotic",
+      "tag": "Parade & Band"
+    },
+    {
+      "id": "gal-assembly",
+      "src": "assets/images/hgal4.jpg",
+      "title": "Morning Mass Assembly",
+      "description": "Daily collective assembly instilling unity, gratitude, and discipline across all grades.",
+      "category": "civic",
+      "tag": "Morning Pledge"
+    },
+    {
+      "id": "gal-election",
+      "src": "assets/images/student-election.jpg",
+      "title": "Student Council Election",
+      "description": "Students learn constitutional franchise, democratic voting, ballot handling, and civic participation.",
+      "category": "civic",
+      "tag": "Leadership"
+    },
+    {
+      "id": "gal-kargil",
+      "src": "assets/images/kargildiwas.jpg",
+      "title": "Kargil Vijay Diwas",
+      "description": "A student programme remembering and honouring the courage and sacrifice of India's brave soldiers.",
+      "category": "patriotic",
+      "tag": "Remembrance Day"
+    },
+    {
+      "id": "gal-ekped",
+      "src": "assets/images/Ek-ped-maa-ke-naam-activity.jpg",
+      "title": "Ek Ped Maa Ke Naam",
+      "description": "Students take part in tree-planting and environmental care activities across the school campus.",
+      "category": "environment",
+      "tag": "Environment Drive"
+    },
+    {
+      "id": "gal-population",
+      "src": "assets/images/worldpopulationday.jpg",
+      "title": "World Population Day",
+      "description": "Students present cultural dramas, tableaux, and messages about sustainability and national welfare.",
+      "category": "civic",
+      "tag": "Global Awareness"
+    },
+    {
+      "id": "gal-yoga",
+      "src": "assets/images/gal4.jpg",
+      "title": "Yoga Day & Pyramids",
+      "description": "Students demonstrate balanced yoga postures, group pyramids, and breathing exercises for holistic well-being.",
+      "category": "environment",
+      "tag": "Mind & Wellness"
+    },
+    {
+      "id": "gal-ewaste",
+      "src": "assets/images/hgal2.jpg",
+      "title": "E-Waste Awareness Campaign",
+      "description": "Students championing safe electronic recycling through handmade posters and campus collection drives.",
+      "category": "environment",
+      "tag": "Eco-Heritage"
+    },
+    {
+      "id": "gal-reading",
+      "src": "assets/images/hgal5.jpg",
+      "title": "Reading Awareness March",
+      "description": "Students holding literary quotes across campus to inspire a lifelong love for reading.",
+      "category": "academic",
+      "tag": "Literacy"
+    },
+    {
+      "id": "gal-rakhi",
+      "src": "assets/images/hgal3.jpg",
+      "title": "Festive Art & Craft Display",
+      "description": "Handcrafted origami flowers, illustrations, and Raksha Bandhan greetings created by students.",
+      "category": "academic",
+      "tag": "Creative Arts"
+    },
+    {
+      "id": "gal-results-poster",
+      "src": "assets/images/gal3.jpg",
+      "title": "Grade 10 Results 2025–26",
+      "description": "Celebrating the seventh consecutive 100% CBSE Class 10 board result milestone across all 30 candidates.",
+      "category": "academic",
+      "tag": "Academic Honours"
+    },
+    {
+      "id": "gal-press-vk",
+      "src": "assets/images/gal1.jpg",
+      "title": "State Press Recognition",
+      "description": "Newspaper coverage honouring top Class 10 board performers and 7 consecutive years of 100% results.",
+      "category": "academic",
+      "tag": "Press Coverage"
+    },
+    {
+      "id": "gal-career",
+      "src": "assets/images/gal6.jpg",
+      "title": "Healthcare Career Role-Play",
+      "description": "Students dress as dermatologists, ENT specialists, and doctors to share public health insights.",
+      "category": "civic",
+      "tag": "Career Exploration"
+    },
+    {
+      "id": "gal-envday",
+      "src": "assets/images/gal7.jpg",
+      "title": "World Environment Day",
+      "description": "Student elocutions on saving nature, water conservation, and sustainable campus pledges.",
+      "category": "environment",
+      "tag": "Eco-Awareness"
+    }
+  ],
+  "documents": {
+    "academicCalendar": {
+      "title": "Academic Calendar 2026–27",
+      "year": "2026–2027",
+      "pdfUrl": "https://vivekedu.org/documents/Academic-calender-2026-27.pdf",
+      "notes": "Complete term schedule, holiday lists, and assessment milestones for the school year."
+    },
+    "feeStructure": {
+      "title": "Fee Structure 2026–27",
+      "year": "2026–2027",
+      "pdfUrl": "https://vivekedu.org/documents/fee-structur-2026.pdf",
+      "notes": "Annual tuition and school fee schedule from Bal Vatika to Class 10."
+    }
+  },
+  "studentStrength": [
+    {
+      "id": "foundational",
+      "name": "Foundational Stage",
+      "subtitle": "3 Years Balavatika (Pre School) + Grade 1 & 2",
+      "classes": [
+        {
+          "className": "Bal Vatika 1 (Pre-KG)",
+          "section": "Main",
+          "count": 17
+        },
+        {
+          "className": "Bal Vatika 2 (LKG)",
+          "section": "Section A",
+          "count": 26
+        },
+        {
+          "className": "Bal Vatika 2 (LKG)",
+          "section": "Section B",
+          "count": 24
+        },
+        {
+          "className": "Bal Vatika 3 (UKG)",
+          "section": "Section A",
+          "count": 29
+        },
+        {
+          "className": "Bal Vatika 3 (UKG)",
+          "section": "Section B",
+          "count": 27
+        },
+        {
+          "className": "Grade 1",
+          "section": "Section A",
+          "count": 31
+        },
+        {
+          "className": "Grade 1",
+          "section": "Section B",
+          "count": 31
+        },
+        {
+          "className": "Grade 2",
+          "section": "Section A",
+          "count": 31
+        },
+        {
+          "className": "Grade 2",
+          "section": "Section B",
+          "count": 31
+        }
+      ]
+    },
+    {
+      "id": "preparatory",
+      "name": "Preparatory Stage",
+      "subtitle": "Grade 3, 4 & 5",
+      "classes": [
+        {
+          "className": "Grade 3",
+          "section": "Section A",
+          "count": 22
+        },
+        {
+          "className": "Grade 3",
+          "section": "Section B",
+          "count": 22
+        },
+        {
+          "className": "Grade 4",
+          "section": "Section A",
+          "count": 26
+        },
+        {
+          "className": "Grade 4",
+          "section": "Section B",
+          "count": 26
+        },
+        {
+          "className": "Grade 5",
+          "section": "Section A",
+          "count": 28
+        },
+        {
+          "className": "Grade 5",
+          "section": "Section B",
+          "count": 28
+        }
+      ]
+    },
+    {
+      "id": "middle",
+      "name": "Middle Stage",
+      "subtitle": "Grade 6, 7 & 8",
+      "classes": [
+        {
+          "className": "Grade 6",
+          "section": "Standard",
+          "count": 45
+        },
+        {
+          "className": "Grade 7",
+          "section": "Standard",
+          "count": 41
+        },
+        {
+          "className": "Grade 8",
+          "section": "Standard",
+          "count": 38
+        }
+      ]
+    },
+    {
+      "id": "secondary",
+      "name": "Secondary Stage",
+      "subtitle": "Grade 9 & 10",
+      "classes": [
+        {
+          "className": "Grade 9",
+          "section": "Standard",
+          "count": 28
+        },
+        {
+          "className": "Grade 10 (CBSE Board Exam)",
+          "section": "Standard",
+          "count": 21
+        }
+      ]
+    }
+  ],
+  "faculty": [
+    {
+      "id": "fac-1",
+      "name": "Tejigoudar Ashwini Marigoudar",
+      "category": "admin",
+      "badge": "Principal",
+      "role": "Head of Institution",
+      "qualification": "M.Sc B.Ed",
+      "photo": "assets/images/principal.jpg",
+      "experience": "14 Years"
+    },
+    {
+      "id": "fac-2",
+      "name": "Bhagyashree",
+      "category": "special",
+      "badge": "Wellness Teacher",
+      "role": "Wellness Teacher",
+      "qualification": "MA",
+      "photo": ""
+    },
+    {
+      "id": "fac-3",
+      "name": "Jalajakshi B",
+      "category": "special",
+      "badge": "Special Educator",
+      "role": "Special Educator",
+      "qualification": "B.A B.Ed IDD",
+      "photo": ""
+    },
+    {
+      "id": "fac-4",
+      "name": "Likhitha M G",
+      "category": "tgt",
+      "badge": "TGT",
+      "role": "Trained Graduate Teacher",
+      "qualification": "B.E B.Ed",
+      "photo": ""
+    },
+    {
+      "id": "fac-5",
+      "name": "Dhanya Chaliyan",
+      "category": "tgt",
+      "badge": "TGT",
+      "role": "Trained Graduate Teacher",
+      "qualification": "MA B.Ed",
+      "photo": ""
+    },
+    {
+      "id": "fac-6",
+      "name": "Sowmyashree H M",
+      "category": "tgt",
+      "badge": "TGT",
+      "role": "Trained Graduate Teacher",
+      "qualification": "M.Sc B.Ed",
+      "photo": ""
+    },
+    {
+      "id": "fac-7",
+      "name": "Shiral Sumitra Mahesh",
+      "category": "tgt",
+      "badge": "TGT",
+      "role": "Trained Graduate Teacher",
+      "qualification": "BA B.Ed",
+      "photo": ""
+    },
+    {
+      "id": "fac-8",
+      "name": "Arathi Baradi",
+      "category": "tgt",
+      "badge": "TGT",
+      "role": "Trained Graduate Teacher",
+      "qualification": "B.A B.Ed",
+      "photo": ""
+    },
+    {
+      "id": "fac-9",
+      "name": "Shobha V",
+      "category": "tgt",
+      "badge": "TGT",
+      "role": "Trained Graduate Teacher",
+      "qualification": "M A B.Ed",
+      "photo": ""
+    },
+    {
+      "id": "fac-10",
+      "name": "Swetha B P",
+      "category": "tgt",
+      "badge": "TGT",
+      "role": "Trained Graduate Teacher",
+      "qualification": "M.A B.Ed",
+      "photo": ""
+    },
+    {
+      "id": "fac-11",
+      "name": "Santosh Kumar J D",
+      "category": "tgt",
+      "badge": "TGT",
+      "role": "Trained Graduate Teacher",
+      "qualification": "B.Sc B.Ed",
+      "photo": ""
+    },
+    {
+      "id": "fac-12",
+      "name": "Vidya G",
+      "category": "tgt",
+      "badge": "TGT",
+      "role": "Trained Graduate Teacher",
+      "qualification": "BA B.Ed",
+      "photo": ""
+    },
+    {
+      "id": "fac-13",
+      "name": "Shivakumar M",
+      "category": "tgt",
+      "badge": "TGT",
+      "role": "Trained Graduate Teacher",
+      "qualification": "MA B.Ed",
+      "photo": ""
+    },
+    {
+      "id": "fac-14",
+      "name": "Ashwini A",
+      "category": "tgt",
+      "badge": "TGT",
+      "role": "Trained Graduate Teacher",
+      "qualification": "MSC B.Ed",
+      "photo": ""
+    },
+    {
+      "id": "fac-15",
+      "name": "Manjunatha G",
+      "category": "tgt",
+      "badge": "TGT",
+      "role": "Trained Graduate Teacher",
+      "qualification": "MA B.Ed",
+      "photo": ""
+    },
+    {
+      "id": "fac-16",
+      "name": "Ashok G N",
+      "category": "prt",
+      "badge": "PRT",
+      "role": "Primary Teacher",
+      "qualification": "BA B.PED",
+      "photo": ""
+    },
+    {
+      "id": "fac-17",
+      "name": "S Anusuya",
+      "category": "prt",
+      "badge": "PRT",
+      "role": "Primary Teacher",
+      "qualification": "MSC NTT",
+      "photo": ""
+    },
+    {
+      "id": "fac-18",
+      "name": "Kalpana S",
+      "category": "prt",
+      "badge": "PRT",
+      "role": "Primary Teacher",
+      "qualification": "BCom NTT",
+      "photo": ""
+    },
+    {
+      "id": "fac-19",
+      "name": "Muneedramma N",
+      "category": "prt",
+      "badge": "PRT",
+      "role": "Primary Teacher",
+      "qualification": "BA NTT",
+      "photo": ""
+    },
+    {
+      "id": "fac-20",
+      "name": "Shobha K R",
+      "category": "prt",
+      "badge": "PRT",
+      "role": "Primary Teacher",
+      "qualification": "B.Com NTT",
+      "photo": ""
+    },
+    {
+      "id": "fac-21",
+      "name": "Vani A",
+      "category": "prt",
+      "badge": "PRT",
+      "role": "Primary Teacher",
+      "qualification": "BBM NTT",
+      "photo": ""
+    },
+    {
+      "id": "fac-22",
+      "name": "Lokesh V",
+      "category": "prt",
+      "badge": "PRT",
+      "role": "Primary Teacher",
+      "qualification": "B.com B.Lib",
+      "photo": ""
+    },
+    {
+      "id": "fac-23",
+      "name": "Karthik M",
+      "category": "prt",
+      "badge": "PRT",
+      "role": "Primary Teacher",
+      "qualification": "BA B.PED",
+      "photo": ""
+    },
+    {
+      "id": "fac-24",
+      "name": "Shilpa N",
+      "category": "prt",
+      "badge": "PRT",
+      "role": "Primary Teacher",
+      "qualification": "MSc B.Ed",
+      "photo": ""
+    },
+    {
+      "id": "fac-25",
+      "name": "Rashmi N",
+      "category": "prt",
+      "badge": "PRT",
+      "role": "Primary Teacher",
+      "qualification": "BBM B.Ed",
+      "photo": ""
+    },
+    {
+      "id": "fac-26",
+      "name": "Shruti",
+      "category": "prt",
+      "badge": "PRT",
+      "role": "Primary Teacher",
+      "qualification": "BA B.Ed",
+      "photo": ""
+    },
+    {
+      "id": "fac-27",
+      "name": "Usha R",
+      "category": "prt",
+      "badge": "PRT",
+      "role": "Primary Teacher",
+      "qualification": "BBM PTT",
+      "photo": ""
+    },
+    {
+      "id": "fac-28",
+      "name": "Chaithra B M",
+      "category": "prt",
+      "badge": "PRT",
+      "role": "Primary Teacher",
+      "qualification": "B Com PTT",
+      "photo": ""
+    },
+    {
+      "id": "fac-29",
+      "name": "Vanitha N",
+      "category": "prt",
+      "badge": "PRT",
+      "role": "Primary Teacher",
+      "qualification": "B.Com B.Ed",
+      "photo": ""
+    },
+    {
+      "id": "fac-30",
+      "name": "Rashmi D N",
+      "category": "prt",
+      "badge": "PRT",
+      "role": "Primary Teacher",
+      "qualification": "B.A B.Ed",
+      "photo": ""
+    },
+    {
+      "id": "fac-31",
+      "name": "Sujatha Kasheed",
+      "category": "prt",
+      "badge": "PRT",
+      "role": "Primary Teacher",
+      "qualification": "BA B.Ed",
+      "photo": ""
+    },
+    {
+      "id": "fac-32",
+      "name": "Moni Jaiswal",
+      "category": "prt",
+      "badge": "PRT",
+      "role": "Primary Teacher",
+      "qualification": "M A",
+      "photo": ""
+    },
+    {
+      "id": "fac-33",
+      "name": "Anita Naganath Sanjiv",
+      "category": "prt",
+      "badge": "PRT",
+      "role": "Primary Teacher",
+      "qualification": "B.E",
+      "photo": ""
+    },
+    {
+      "id": "fac-34",
+      "name": "Roopa S B",
+      "category": "prt",
+      "badge": "PRT",
+      "role": "Primary Teacher",
+      "qualification": "B.Sc B.Ed",
+      "photo": ""
+    },
+    {
+      "id": "fac-35",
+      "name": "Divya GV",
+      "category": "prt",
+      "badge": "PRT",
+      "role": "Primary Teacher",
+      "qualification": "B.A. B.Ed",
+      "photo": ""
+    },
+    {
+      "id": "fac-36",
+      "name": "Nalini N",
+      "category": "prt",
+      "badge": "PRT",
+      "role": "Primary Teacher",
+      "qualification": "BA D.Ed",
+      "photo": ""
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+server.py
+SVVK_Website_Complete_Documentation.pdf
+assets/data/admin-auth.json
+assets/data/enquiries.json
